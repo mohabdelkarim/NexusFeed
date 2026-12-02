@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response)  
+> MarkTechPost · Dec 02
+
 > [The absolute best Black Friday deals we’ve found (so far)](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas)  
 > The Verge · Nov 27
 
@@ -53,9 +56,6 @@
 
 > [Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft…](https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences)  
 > Microsoft AI · Nov 17
-
-> [XYBench: Helping with the problem behind the question](https://huggingface.co/blog/allenai/xybench)  
-> HuggingFace · Nov 13
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
 

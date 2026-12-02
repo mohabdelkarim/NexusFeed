@@ -1,5 +1,27 @@
 [
   {
+    "authoritative_score": 9.5,
+    "canonical_url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response",
+    "published_at": "2026-12-02T06:54:35Z",
+    "saved_at": "2026-12-02T07:29:49Z",
+    "score": {
+      "freshness_score": 2.0,
+      "impact_score": 3.0,
+      "novelty_score": 3.0,
+      "reason": "New open model with high impact and freshness",
+      "red_flag": false,
+      "red_flag_reason": null,
+      "source_score": 1.5,
+      "total_score": 9.5
+    },
+    "source": "MarkTechPost",
+    "summary": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appear...",
+    "tier": "A",
+    "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+    "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response",
+    "url_hash": "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f"
+  },
+  {
     "authoritative_score": 8.5,
     "canonical_url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
     "published_at": "2026-11-27T18:59:19Z",
