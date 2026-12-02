@@ -1,51 +1,51 @@
 {
-  "digest_date": "2026-11-28",
-  "saved_at": "2026-11-28T01:09:16Z",
+  "digest_date": "2026-12-02",
+  "saved_at": "2026-12-02T14:54:30Z",
   "stories": [
     {
-      "article_url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
-      "full_title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "one_line_summary": "German company Q.ANT introduces light\u2011based chip to cut AI energy usage",
+      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "full_title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "one_line_summary": "OpenAI cuts Dots AI agents price to $20/month in ChatGPT Plus",
       "rank": 1,
       "score": 9.4,
-      "source_name": "Wired AI",
+      "source_name": "The Verge",
       "source_tier": "A"
     },
     {
-      "article_url": "https://research.google/blog/supercharging-transformer-residual-connections",
-      "full_title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "one_line_summary": "Google releases DeepCrossAttention, speeding transformer inference by up to three times",
+      "article_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "full_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "one_line_summary": "AWS adds Anthropic Claude to its AI Factories, enabling on\u2011prem deployment",
       "rank": 2,
       "score": 9.1,
-      "source_name": "Google Research Blog",
+      "source_name": "TechCrunch",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady",
-      "full_title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "one_line_summary": "Meta opens PyTorch GreenLight, enabling AI\u2011driven pull request approvals",
+      "article_url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model",
+      "full_title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+      "one_line_summary": "Alibaba launches full\u2011duplex voice model for live calls and task work",
       "rank": 3,
-      "score": 8.7,
-      "source_name": "InfoQ AI/ML",
-      "source_tier": "B"
-    },
-    {
-      "article_url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact",
-      "full_title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-      "one_line_summary": "Netflix develops Quasar to track downstream impact of library updates",
-      "rank": 4,
-      "score": 8.5,
-      "source_name": "InfoQ AI/ML",
-      "source_tier": "B"
-    },
-    {
-      "article_url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models",
-      "full_title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target\u2019s Sparse KV Cache",
-      "one_line_summary": "Tencent releases DFly2, a speculative decoding method for sparse\u2011attention LLMs",
-      "rank": 5,
-      "score": 8.3,
+      "score": 8.8,
       "source_name": "MarkTechPost",
       "source_tier": "A"
+    },
+    {
+      "article_url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion",
+      "full_title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
+      "one_line_summary": "IBM releases Granite Docling V2, vision\u2011language models for document conversion",
+      "rank": 4,
+      "score": 8.5,
+      "source_name": "MarkTechPost",
+      "source_tier": "A"
+    },
+    {
+      "article_url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source",
+      "full_title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+      "one_line_summary": "Cloudflare releases Kitesurf, a Rust\u2011Wasm browser engine for AI agents",
+      "rank": 5,
+      "score": 8.2,
+      "source_name": "InfoQ AI/ML",
+      "source_tier": "B"
     }
   ]
 }

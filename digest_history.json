@@ -1,31 +1,6 @@
 {
   "recent_titles": [
     {
-      "cleaned_title": "us financial crimes bureau discloses \u2018cybersecurity incident\u2019",
-      "sent_at": "2026-11-25T01:56:21Z",
-      "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident"
-    },
-    {
-      "cleaned_title": "jensen huang\u2019s return shows nvidia too big police",
-      "sent_at": "2026-11-25T01:56:21Z",
-      "url": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks"
-    },
-    {
-      "cleaned_title": "us army about blow up nearly 10,000 pounds unstable explosives iowa",
-      "sent_at": "2026-11-25T01:56:21Z",
-      "url": "https://www.theverge.com/science/1041819/us-army-detonation-lead-explosives-iowa"
-    },
-    {
-      "cleaned_title": "tidal announces ban ai-generated music; 27 million tracks will be deleted",
-      "sent_at": "2026-11-25T01:56:21Z",
-      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9"
-    },
-    {
-      "cleaned_title": "gemini changing game golden state's organization fans.",
-      "sent_at": "2026-11-25T01:56:21Z",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state"
-    },
-    {
       "cleaned_title": "breed chip runs models using waves light",
       "sent_at": "2026-11-28T01:09:16Z",
       "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
@@ -49,6 +24,31 @@
       "cleaned_title": "tencent open-sources dfly2: speculative decoding that reuses target\u2019s sparse kv cache",
       "sent_at": "2026-11-28T01:09:16Z",
       "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models"
+    },
+    {
+      "cleaned_title": "openai just dropped cost dots $80 month",
+      "sent_at": "2026-12-02T14:54:30Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "cleaned_title": "aws making anthropic claude available on-premises first time",
+      "sent_at": "2026-12-02T14:54:30Z",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"
+    },
+    {
+      "cleaned_title": "alibaba qwen releases qwen-audio-3.1-live, full-duplex voice model that talks while agents work",
+      "sent_at": "2026-12-02T14:54:30Z",
+      "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model"
+    },
+    {
+      "cleaned_title": "meet ibm granite docling v2: family open 2b 500m models that converts pages doclang",
+      "sent_at": "2026-12-02T14:54:30Z",
+      "url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion"
+    },
+    {
+      "cleaned_title": "cloudflare open-sources its kitesurf browser engine agents",
+      "sent_at": "2026-12-02T14:54:30Z",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source"
     }
   ],
   "url_hashes": [
@@ -293,6 +293,11 @@
     "8a952e6dea4cd37582529417e11e3c93c99807900dc4dc83974d2a98d63722e8",
     "e89fb0d1bf0fe70a8efe37c1ef8300bcd9b25d9f186ea27ec8dc7adee23037cf",
     "e88e0d1dfc6375d61064784b8d277a2b7a4ecb4b44c3d0bb28b61b013524bad7",
-    "0e2b345431c7ee0dab007957da1459174706aeab5604437c02569d1d87a656fb"
+    "0e2b345431c7ee0dab007957da1459174706aeab5604437c02569d1d87a656fb",
+    "056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278",
+    "9c24255ea816555a17917e9c9ed747883289b4c4e4658acd101beb0029d7043d",
+    "a3bf70a86df58c1df229ffeb459976d5cb24cb209f11288927f0c08f05a9f29b",
+    "126a2cfedfd26a3edc1bbbc1cd9fc0b479b6f71686ebca6c51fdbb819d865367",
+    "a252a4b6ae1f67c3b891f0a9824ebee94e613f7516a03ffe7b26acb7587fa156"
   ]
 }
