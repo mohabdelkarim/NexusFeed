@@ -1,5 +1,27 @@
 [
   {
+    "authoritative_score": 8.5,
+    "canonical_url": "https://www.infoq.com/articles/scoring-ai-test-automation",
+    "published_at": "2026-12-03T09:00:00Z",
+    "saved_at": "2026-12-03T09:55:36Z",
+    "score": {
+      "freshness_score": 2.0,
+      "impact_score": 2.5,
+      "novelty_score": 3.0,
+      "reason": "New release with broad developer impact and very fresh",
+      "red_flag": false,
+      "red_flag_reason": null,
+      "source_score": 1.0,
+      "total_score": 8.5
+    },
+    "source": "InfoQ AI/ML",
+    "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and int...",
+    "tier": "B",
+    "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+    "url": "https://www.infoq.com/articles/scoring-ai-test-automation",
+    "url_hash": "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87"
+  },
+  {
     "authoritative_score": 9.5,
     "canonical_url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response",
     "published_at": "2026-12-02T06:54:35Z",
@@ -416,27 +438,5 @@
     "title": "Spotify expands its AI push with a ChatGPT-like music assistant",
     "url": "https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant",
     "url_hash": "2926143ff589a8d471ee68b05ac4620e69a24993e5eaaa5223d72d23e09dd826"
-  },
-  {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.infoq.com/news/2026/07/akrites-open-source-ai-threats",
-    "published_at": "2026-07-10T12:00:00Z",
-    "saved_at": "2026-07-10T12:40:23Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "The article is about a new release of a critical open source software protection initiative.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.0,
-      "total_score": 8.5
-    },
-    "source": "InfoQ AI/ML",
-    "summary": "The Linux Foundation has launched Akrites, a new industry-wide initiative aimed at defending the world's most critical open source software against a rapidly evolving generation of AI-enabled cyber threats. By Craig Risi",
-    "tier": "B",
-    "title": "Linux Foundation Launches Akrites to Protect Critical Open Source Software from AI-Powered Threats",
-    "url": "https://www.infoq.com/news/2026/07/akrites-open-source-ai-threats",
-    "url_hash": "f3845f235d8107add910c9f74e67cee839e9b69e6f242dcb99d9eb0ed9f05918"
   }
 ]

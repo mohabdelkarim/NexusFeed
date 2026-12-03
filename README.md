@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation)  
+> InfoQ AI/ML · Dec 03
+
 > [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response)  
 > MarkTechPost · Dec 02
 
@@ -53,9 +56,6 @@
 
 > [The Gemini app is now available on lower-memory Android devices.](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices)  
 > Google AI · Nov 18
-
-> [Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft…](https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences)  
-> Microsoft AI · Nov 17
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
 

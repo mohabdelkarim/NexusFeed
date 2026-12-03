@@ -47,6 +47,10 @@
     {
       "hash": "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f",
       "posted_at": "2026-12-02T07:29:49Z"
+    },
+    {
+      "hash": "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
+      "posted_at": "2026-12-03T09:55:36Z"
     }
   ],
   "hashes": [
@@ -59,6 +63,7 @@
     "ab23a7fa21e24fb3c24226790bb08f711e3c8669c84a5666d3351f7cbde7aa1f",
     "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f",
     "d554968d531128e76419281c0ea7456dcebd0d8097b10d474bbe70e9afb4943e",
+    "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e730f1fd52f7736c70d170a7ee213913b4e98ded4ffeb0ca445e838de2316d11",
     "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d",
     "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a"
@@ -135,6 +140,12 @@
       "posted_at": "2026-12-02T07:29:49Z",
       "score": 9.5,
       "source": "MarkTechPost"
+    },
+    {
+      "cleaned_title": "article beyond pass rate scoring ai test automation reliability perception intent",
+      "posted_at": "2026-12-03T09:55:36Z",
+      "score": 8.5,
+      "source": "InfoQ AI/ML"
     }
   ]
 }
