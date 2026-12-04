@@ -1,29 +1,6 @@
 {
   "date": "2026-12-04",
-  "last_post_time": null,
-  "pending_best": {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
-    "cleaned_title": "meet minimax m4 2 74t open weight moe model built chip limits",
-    "index": 0,
-    "published_at": "2026-12-04T05:28:03Z",
-    "saved_at": "2026-12-04T06:44:36Z",
-    "score": {
-      "freshness_score": 1.5,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release with broad impact and very fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
-    },
-    "source": "MarkTechPost",
-    "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip L...",
-    "tier": "A",
-    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-    "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
-    "url_hash": "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047"
-  },
-  "posts_today": 0
+  "last_post_time": "2026-12-04T18:52:51Z",
+  "pending_best": null,
+  "posts_today": 1
 }

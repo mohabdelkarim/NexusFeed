@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model)  
+> MarkTechPost · Dec 04
+
 > [Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation)  
 > InfoQ AI/ML · Dec 03
 
@@ -53,9 +56,6 @@
 
 > [ChatGPT can transcribe as you speak now with Live Dictation](https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation)  
 > The Verge · Nov 19
-
-> [The Gemini app is now available on lower-memory Android devices.](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices)  
-> Google AI · Nov 18
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
 

@@ -51,6 +51,10 @@
     {
       "hash": "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
       "posted_at": "2026-12-03T09:55:36Z"
+    },
+    {
+      "hash": "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
+      "posted_at": "2026-12-04T18:52:51Z"
     }
   ],
   "hashes": [
@@ -66,6 +70,7 @@
     "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e730f1fd52f7736c70d170a7ee213913b4e98ded4ffeb0ca445e838de2316d11",
     "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d",
+    "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
     "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a"
   ],
   "recent_titles": [
@@ -146,6 +151,12 @@
       "posted_at": "2026-12-03T09:55:36Z",
       "score": 8.5,
       "source": "InfoQ AI/ML"
+    },
+    {
+      "cleaned_title": "meet minimax m4 2 74t open weight moe model built chip limits",
+      "posted_at": "2026-12-04T18:52:51Z",
+      "score": 8.5,
+      "source": "MarkTechPost"
     }
   ]
 }

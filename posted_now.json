@@ -1,6 +1,28 @@
 [
   {
     "authoritative_score": 8.5,
+    "canonical_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
+    "published_at": "2026-12-04T05:28:03Z",
+    "saved_at": "2026-12-04T18:52:51Z",
+    "score": {
+      "freshness_score": 1.5,
+      "impact_score": 2.5,
+      "novelty_score": 3.0,
+      "reason": "New release with broad impact and very fresh",
+      "red_flag": false,
+      "red_flag_reason": null,
+      "source_score": 1.5,
+      "total_score": 8.5
+    },
+    "source": "MarkTechPost",
+    "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip L...",
+    "tier": "A",
+    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+    "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
+    "url_hash": "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047"
+  },
+  {
+    "authoritative_score": 8.5,
     "canonical_url": "https://www.infoq.com/articles/scoring-ai-test-automation",
     "published_at": "2026-12-03T09:00:00Z",
     "saved_at": "2026-12-03T09:55:36Z",
@@ -416,27 +438,5 @@
     "title": "Meta accused of using biased AI targeting for mass layoffs",
     "url": "https://www.theverge.com/tech/965486/meta-lawsuit-former-employees-ai-layoffs",
     "url_hash": "299bc3d1cdce6c01cba82bec83b9d3a61765a82308c0367c62b01e0f6c77f23e"
-  },
-  {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant",
-    "published_at": "2026-07-14T14:06:47Z",
-    "saved_at": "2026-07-14T14:13:24Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "High novelty and impact scores due to the introduction of a new AI-powered feature, combined with a high freshness score due to recent publication and a good source score from TechCrunch.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
-    },
-    "source": "TechCrunch",
-    "summary": "Spotify is rolling out a new AI-powered conversational feature that lets Premium subscribers chat with the app to discover music, podcasts, and audiobooks, and more.",
-    "tier": "A",
-    "title": "Spotify expands its AI push with a ChatGPT-like music assistant",
-    "url": "https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant",
-    "url_hash": "2926143ff589a8d471ee68b05ac4620e69a24993e5eaaa5223d72d23e09dd826"
   }
 ]
