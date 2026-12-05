@@ -1,51 +1,51 @@
 {
-  "digest_date": "2026-12-02",
-  "saved_at": "2026-12-02T14:54:30Z",
+  "digest_date": "2026-12-05",
+  "saved_at": "2026-12-05T00:39:40Z",
   "stories": [
     {
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "full_title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "one_line_summary": "OpenAI cuts Dots AI agents price to $20/month in ChatGPT Plus",
+      "article_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "full_title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "one_line_summary": "OpenAI\u2019s revenue stagnates, billing issues with new models, ad revenue may improve",
       "rank": 1,
-      "score": 9.4,
-      "source_name": "The Verge",
-      "source_tier": "A"
-    },
-    {
-      "article_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "full_title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "one_line_summary": "AWS adds Anthropic Claude to its AI Factories, enabling on\u2011prem deployment",
-      "rank": 2,
       "score": 9.1,
       "source_name": "TechCrunch",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model",
-      "full_title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "one_line_summary": "Alibaba launches full\u2011duplex voice model for live calls and task work",
-      "rank": 3,
+      "article_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "full_title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "one_line_summary": "Chamberlain\u2019s terms allow it to use users\u2019 data for AI training",
+      "rank": 2,
       "score": 8.8,
-      "source_name": "MarkTechPost",
+      "source_name": "The Verge",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion",
-      "full_title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-      "one_line_summary": "IBM releases Granite Docling V2, vision\u2011language models for document conversion",
-      "rank": 4,
+      "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "full_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "one_line_summary": "TSMC starts construction of new 3nm plant in Arizona, boosting U.S. chip supply",
+      "rank": 3,
       "score": 8.5,
-      "source_name": "MarkTechPost",
+      "source_name": "The Verge",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source",
-      "full_title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
-      "one_line_summary": "Cloudflare releases Kitesurf, a Rust\u2011Wasm browser engine for AI agents",
+      "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "full_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "one_line_summary": "OpenAI limits independent evaluator program, sparking concerns over bias",
+      "rank": 4,
+      "score": 8.3,
+      "source_name": "TechCrunch",
+      "source_tier": "A"
+    },
+    {
+      "article_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model",
+      "full_title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "one_line_summary": "Mistral AI launches Crashtral, a physics model predicting vehicle crash deformation",
       "rank": 5,
-      "score": 8.2,
-      "source_name": "InfoQ AI/ML",
-      "source_tier": "B"
+      "score": 7.9,
+      "source_name": "MarkTechPost",
+      "source_tier": "A"
     }
   ]
 }

@@ -49,6 +49,31 @@
       "cleaned_title": "cloudflare open-sources its kitesurf browser engine agents",
       "sent_at": "2026-12-02T14:54:30Z",
       "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source"
+    },
+    {
+      "cleaned_title": "openai\u2019s annualized revenue reportedly hovers $50b",
+      "sent_at": "2026-12-05T00:39:40Z",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
+    },
+    {
+      "cleaned_title": "chamberlain giving itself permanent license your data may use it train",
+      "sent_at": "2026-12-05T00:39:40Z",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+    },
+    {
+      "cleaned_title": "tsmc breaks ground fifth arizona chipmaking plant",
+      "sent_at": "2026-12-05T00:39:40Z",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+    },
+    {
+      "cleaned_title": "openai restricting its independent evaluators, apollo research exec says",
+      "sent_at": "2026-12-05T00:39:40Z",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
+    },
+    {
+      "cleaned_title": "mistral releases crashtral, 1.5b crash simulation foundation model",
+      "sent_at": "2026-12-05T00:39:40Z",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model"
     }
   ],
   "url_hashes": [
@@ -298,6 +323,11 @@
     "9c24255ea816555a17917e9c9ed747883289b4c4e4658acd101beb0029d7043d",
     "a3bf70a86df58c1df229ffeb459976d5cb24cb209f11288927f0c08f05a9f29b",
     "126a2cfedfd26a3edc1bbbc1cd9fc0b479b6f71686ebca6c51fdbb819d865367",
-    "a252a4b6ae1f67c3b891f0a9824ebee94e613f7516a03ffe7b26acb7587fa156"
+    "a252a4b6ae1f67c3b891f0a9824ebee94e613f7516a03ffe7b26acb7587fa156",
+    "d60c96e50bc4918675ea47e87ff6f62bf47492315fc4ac7708e0b2280a25d7da",
+    "c8b185903fcb431976686dfeb763a7b4484ad6b357dfcd37dba806437299ad96",
+    "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
+    "650adfef360907d5cf761c757438e4eae52bb88252f6ecb8edec382fa16ed07f",
+    "5edffce792b1f92a13b0879b9f80fdbcedd3048e5b5fc169e2ae88c9d97f0224"
   ]
 }
