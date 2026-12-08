@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)  
+> The Verge · Dec 08
+
 > [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model)  
 > MarkTechPost · Dec 04
 
@@ -52,9 +55,6 @@
 > The Verge · Nov 25
 
 > [Apple is hiring engineers to build its own AI agent](https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing)  
-> The Verge · Nov 19
-
-> [ChatGPT can transcribe as you speak now with Live Dictation](https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation)  
 > The Verge · Nov 19
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>

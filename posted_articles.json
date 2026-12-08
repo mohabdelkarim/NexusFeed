@@ -55,6 +55,10 @@
     {
       "hash": "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
       "posted_at": "2026-12-04T18:52:51Z"
+    },
+    {
+      "hash": "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
+      "posted_at": "2026-12-08T21:41:33Z"
     }
   ],
   "hashes": [
@@ -66,6 +70,7 @@
     "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
     "ab23a7fa21e24fb3c24226790bb08f711e3c8669c84a5666d3351f7cbde7aa1f",
     "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f",
+    "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
     "d554968d531128e76419281c0ea7456dcebd0d8097b10d474bbe70e9afb4943e",
     "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e730f1fd52f7736c70d170a7ee213913b4e98ded4ffeb0ca445e838de2316d11",
@@ -157,6 +162,12 @@
       "posted_at": "2026-12-04T18:52:51Z",
       "score": 8.5,
       "source": "MarkTechPost"
+    },
+    {
+      "cleaned_title": "anthropic blocks claude cybersecurity research that could crack encryption",
+      "posted_at": "2026-12-08T21:41:33Z",
+      "score": 8.5,
+      "source": "The Verge"
     }
   ]
 }

@@ -1,6 +1,28 @@
 [
   {
     "authoritative_score": 8.5,
+    "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "published_at": "2026-12-08T21:31:00Z",
+    "saved_at": "2026-12-08T21:41:33Z",
+    "score": {
+      "freshness_score": 2.0,
+      "impact_score": 3.0,
+      "novelty_score": 2.0,
+      "reason": "Industry move blocking research, high impact, fresh, good source.",
+      "red_flag": false,
+      "red_flag_reason": null,
+      "source_score": 1.5,
+      "total_score": 8.5
+    },
+    "source": "The Verge",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safegua...",
+    "tier": "A",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "url_hash": "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3"
+  },
+  {
+    "authoritative_score": 8.5,
     "canonical_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
     "published_at": "2026-12-04T05:28:03Z",
     "saved_at": "2026-12-04T18:52:51Z",
@@ -416,27 +438,5 @@
     "title": "JetBrains Open-Sources KotlinLLM: Smart Macros That Generate Kotlin Source Code at Runtime and Hot-Reload It Through JDI",
     "url": "https://www.marktechpost.com/2026/07/31/jetbrains-research-open-sources-kotlinllm-intellij-plugin-kotlin-runtime-llm",
     "url_hash": "6cbdffa80a320f5dd830beadc2704a0a823dec35fbe344e663096f4aba754afd"
-  },
-  {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.theverge.com/tech/965486/meta-lawsuit-former-employees-ai-layoffs",
-    "published_at": "2026-07-14T17:18:11Z",
-    "saved_at": "2026-07-14T17:54:12Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "The article is about a recent lawsuit against Meta, which has high novelty and impact scores.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
-    },
-    "source": "The Verge",
-    "summary": "A group of 26 former Meta employees is suing the company over claims that it used AI tools to unfairly target workers on leave with layoffs, as reported earlier by Reuters. In the lawsuit, the employees allege Meta determined which workers to dismiss based on performance data collected by a \"conste...",
-    "tier": "A",
-    "title": "Meta accused of using biased AI targeting for mass layoffs",
-    "url": "https://www.theverge.com/tech/965486/meta-lawsuit-former-employees-ai-layoffs",
-    "url_hash": "299bc3d1cdce6c01cba82bec83b9d3a61765a82308c0367c62b01e0f6c77f23e"
   }
 ]
