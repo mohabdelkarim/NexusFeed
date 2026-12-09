@@ -1,5 +1,27 @@
 [
   {
+    "authoritative_score": 9.5,
+    "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "published_at": "2026-12-09T22:30:00Z",
+    "saved_at": "2026-12-09T23:10:49Z",
+    "score": {
+      "freshness_score": 2.0,
+      "impact_score": 2.5,
+      "novelty_score": 3.0,
+      "reason": "New release targeting developers",
+      "red_flag": false,
+      "red_flag_reason": null,
+      "source_score": 2.0,
+      "total_score": 9.5
+    },
+    "source": "Google AI",
+    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "tier": "S",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "url_hash": "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13"
+  },
+  {
     "authoritative_score": 8.5,
     "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
     "published_at": "2026-12-08T21:31:00Z",
@@ -416,27 +438,5 @@
     "title": "Scientists Used AI to Create 16 New Viruses",
     "url": "https://www.wired.com/story/scientists-used-ai-to-create-16-new-viruses",
     "url_hash": "8c0291ea9ebd8cfdfe8b7e30e6ee72077a558aab4ed281413c69f09b3f539738"
-  },
-  {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.marktechpost.com/2026/07/31/jetbrains-research-open-sources-kotlinllm-intellij-plugin-kotlin-runtime-llm",
-    "published_at": "2026-07-31T10:32:53Z",
-    "saved_at": "2026-07-31T11:49:36Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "The article discusses a new research release by JetBrains, which could have a significant impact on the development of Kotlin.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
-    },
-    "source": "MarkTechPost",
-    "summary": "JetBrains Research has open-sourced KotlinLLM under the Apache License 2.0. The IntelliJ IDEA plugin prototype adds Smart macros, asLlm and mockLlm, whose bodies are generated Kotlin source rather than live model calls. The plugin captures runtime values through JDI, asks an LLM agent for a narrow...",
-    "tier": "A",
-    "title": "JetBrains Open-Sources KotlinLLM: Smart Macros That Generate Kotlin Source Code at Runtime and Hot-Reload It Through JDI",
-    "url": "https://www.marktechpost.com/2026/07/31/jetbrains-research-open-sources-kotlinllm-intellij-plugin-kotlin-runtime-llm",
-    "url_hash": "6cbdffa80a320f5dd830beadc2704a0a823dec35fbe344e663096f4aba754afd"
   }
 ]
