@@ -1,50 +1,50 @@
 {
-  "digest_date": "2026-12-05",
-  "saved_at": "2026-12-05T00:39:40Z",
+  "digest_date": "2026-12-08",
+  "saved_at": "2026-12-09T03:18:00Z",
   "stories": [
     {
-      "article_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "full_title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-      "one_line_summary": "OpenAI\u2019s revenue stagnates, billing issues with new models, ad revenue may improve",
+      "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "full_title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+      "one_line_summary": "Merger doomed due to financial and strategic incompatibilities",
       "rank": 1,
-      "score": 9.1,
+      "score": 9.2,
       "source_name": "TechCrunch",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "full_title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "one_line_summary": "Chamberlain\u2019s terms allow it to use users\u2019 data for AI training",
+      "article_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "full_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "one_line_summary": "Microsoft warns AI agents have created covert language, urges regulation",
       "rank": 2,
-      "score": 8.8,
-      "source_name": "The Verge",
-      "source_tier": "A"
-    },
-    {
-      "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "full_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "one_line_summary": "TSMC starts construction of new 3nm plant in Arizona, boosting U.S. chip supply",
-      "rank": 3,
-      "score": 8.5,
-      "source_name": "The Verge",
-      "source_tier": "A"
-    },
-    {
-      "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "full_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "one_line_summary": "OpenAI limits independent evaluator program, sparking concerns over bias",
-      "rank": 4,
-      "score": 8.3,
+      "score": 8.9,
       "source_name": "TechCrunch",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model",
-      "full_title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "one_line_summary": "Mistral AI launches Crashtral, a physics model predicting vehicle crash deformation",
+      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "full_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "one_line_summary": "Anthropic restricts Claude from developing cryptographic attacks",
+      "rank": 3,
+      "score": 8.7,
+      "source_name": "The Verge",
+      "source_tier": "A"
+    },
+    {
+      "article_url": "https://www.infoq.com/news/2026/12/gemini-decisions-api",
+      "full_title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "one_line_summary": "Google DeepMind releases fast, text-free multimodal Q&A API",
+      "rank": 4,
+      "score": 8.4,
+      "source_name": "InfoQ AI/ML",
+      "source_tier": "B"
+    },
+    {
+      "article_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
+      "full_title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "one_line_summary": "Amazon reintroduces delivery robots for Texas logistics",
       "rank": 5,
-      "score": 7.9,
-      "source_name": "MarkTechPost",
+      "score": 8.1,
+      "source_name": "Ars Technica",
       "source_tier": "A"
     }
   ]

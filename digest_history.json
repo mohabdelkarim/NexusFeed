@@ -1,31 +1,6 @@
 {
   "recent_titles": [
     {
-      "cleaned_title": "breed chip runs models using waves light",
-      "sent_at": "2026-11-28T01:09:16Z",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
-    },
-    {
-      "cleaned_title": "google's deepcrossattention achieves comparable model quality up 3x faster",
-      "sent_at": "2026-11-28T01:09:16Z",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections"
-    },
-    {
-      "cleaned_title": "meta brings code review auto-approval more mainstream pytorch greenlight",
-      "sent_at": "2026-11-28T01:09:16Z",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady"
-    },
-    {
-      "cleaned_title": "netflix builds quasar measure blast radius library api changes",
-      "sent_at": "2026-11-28T01:09:16Z",
-      "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact"
-    },
-    {
-      "cleaned_title": "tencent open-sources dfly2: speculative decoding that reuses target\u2019s sparse kv cache",
-      "sent_at": "2026-11-28T01:09:16Z",
-      "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models"
-    },
-    {
       "cleaned_title": "openai just dropped cost dots $80 month",
       "sent_at": "2026-12-02T14:54:30Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
@@ -74,6 +49,31 @@
       "cleaned_title": "mistral releases crashtral, 1.5b crash simulation foundation model",
       "sent_at": "2026-12-05T00:39:40Z",
       "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model"
+    },
+    {
+      "cleaned_title": "elon musk\u2019s tesla-spacex mega-merger was never going add up",
+      "sent_at": "2026-12-09T03:18:00Z",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up"
+    },
+    {
+      "cleaned_title": "microsoft: agents evade humans, invented their own language, calls laws restrict dangers",
+      "sent_at": "2026-12-09T03:18:00Z",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+    },
+    {
+      "cleaned_title": "anthropic blocks claude cybersecurity research that could crack encryption",
+      "sent_at": "2026-12-09T03:18:00Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "cleaned_title": "gemini decisions api answers questions multimodal inputs milliseconds without generating text",
+      "sent_at": "2026-12-09T03:18:00Z",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api"
+    },
+    {
+      "cleaned_title": "amazon rolls out delivery robots again deliveries texas customers",
+      "sent_at": "2026-12-09T03:18:00Z",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers"
     }
   ],
   "url_hashes": [
@@ -328,6 +328,11 @@
     "c8b185903fcb431976686dfeb763a7b4484ad6b357dfcd37dba806437299ad96",
     "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
     "650adfef360907d5cf761c757438e4eae52bb88252f6ecb8edec382fa16ed07f",
-    "5edffce792b1f92a13b0879b9f80fdbcedd3048e5b5fc169e2ae88c9d97f0224"
+    "5edffce792b1f92a13b0879b9f80fdbcedd3048e5b5fc169e2ae88c9d97f0224",
+    "a6d090f141b07b5c0f11cfcd7587cbe144454520175ae84e0983db10ec1a2763",
+    "c6287c7bb6546c5826a32f366747a967b1b33c59b3d29da359776c2998de2107",
+    "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
+    "26200a0bc4e29211a68ea6134e0096e4e1fe71acd2e83b278576ab463a5c847e",
+    "6d2fb7b49fb16a6c4b06ef1c2a8b0397483a8776df8c65c67dc492818b74bd36"
   ]
 }
