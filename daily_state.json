@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "last_post_time": null,
   "pending_best": {
-    "authoritative_score": 8.0,
-    "canonical_url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
-    "cleaned_title": "amazon will release mobile ai gadgets 2027 customers want it panay says",
-    "index": 10,
-    "published_at": "2026-12-10T19:48:22Z",
-    "saved_at": "2026-12-10T23:39:21Z",
+    "authoritative_score": 8.5,
+    "canonical_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base",
+    "cleaned_title": "thinking machines inkling 2 mini base 26 4b open base model",
+    "index": 1,
+    "published_at": "2026-12-12T00:56:45Z",
+    "saved_at": "2026-12-12T03:08:15Z",
     "score": {
-      "freshness_score": 1.0,
+      "freshness_score": 1.5,
       "impact_score": 2.5,
       "novelty_score": 3.0,
-      "reason": "New release, broad dev impact",
+      "reason": "New large model release",
       "red_flag": false,
       "red_flag_reason": null,
       "source_score": 1.5,
-      "total_score": 8.0
+      "total_score": 8.5
     },
-    "source": "Ars Technica",
-    "summary": "Panos Panay hints at smart glasses and various form factors.",
+    "source": "MarkTechPost",
+    "summary": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appe...",
     "tier": "A",
-    "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
-    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
-    "url_hash": "a4ab80caa1af117ae492982bdb13514f3950de0625a4f9cbaf70c674a912eaa0"
+    "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+    "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base",
+    "url_hash": "f92f1503f747044d048459939535a546540afc49aff1c32fedc4093001464b58"
   },
   "posts_today": 0
 }
