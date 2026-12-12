@@ -1,56 +1,6 @@
 {
   "recent_titles": [
     {
-      "cleaned_title": "openai just dropped cost dots $80 month",
-      "sent_at": "2026-12-02T14:54:30Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-    },
-    {
-      "cleaned_title": "aws making anthropic claude available on-premises first time",
-      "sent_at": "2026-12-02T14:54:30Z",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"
-    },
-    {
-      "cleaned_title": "alibaba qwen releases qwen-audio-3.1-live, full-duplex voice model that talks while agents work",
-      "sent_at": "2026-12-02T14:54:30Z",
-      "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model"
-    },
-    {
-      "cleaned_title": "meet ibm granite docling v2: family open 2b 500m models that converts pages doclang",
-      "sent_at": "2026-12-02T14:54:30Z",
-      "url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion"
-    },
-    {
-      "cleaned_title": "cloudflare open-sources its kitesurf browser engine agents",
-      "sent_at": "2026-12-02T14:54:30Z",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source"
-    },
-    {
-      "cleaned_title": "openai\u2019s annualized revenue reportedly hovers $50b",
-      "sent_at": "2026-12-05T00:39:40Z",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
-    },
-    {
-      "cleaned_title": "chamberlain giving itself permanent license your data may use it train",
-      "sent_at": "2026-12-05T00:39:40Z",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-    },
-    {
-      "cleaned_title": "tsmc breaks ground fifth arizona chipmaking plant",
-      "sent_at": "2026-12-05T00:39:40Z",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
-    },
-    {
-      "cleaned_title": "openai restricting its independent evaluators, apollo research exec says",
-      "sent_at": "2026-12-05T00:39:40Z",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
-    },
-    {
-      "cleaned_title": "mistral releases crashtral, 1.5b crash simulation foundation model",
-      "sent_at": "2026-12-05T00:39:40Z",
-      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model"
-    },
-    {
       "cleaned_title": "elon musk\u2019s tesla-spacex mega-merger was never going add up",
       "sent_at": "2026-12-09T03:18:00Z",
       "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up"
@@ -74,6 +24,31 @@
       "cleaned_title": "amazon rolls out delivery robots again deliveries texas customers",
       "sent_at": "2026-12-09T03:18:00Z",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers"
+    },
+    {
+      "cleaned_title": "introducing gpt\u20116.3 astra",
+      "sent_at": "2026-12-12T09:11:28Z",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "cleaned_title": "google\u2019s synthid detector checking c2pa metadata now",
+      "sent_at": "2026-12-12T09:11:28Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+      "cleaned_title": "thinking machines releases inkling 2 mini base, 26.4b open base model",
+      "sent_at": "2026-12-12T09:11:28Z",
+      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base"
+    },
+    {
+      "cleaned_title": "zoox co-founder\u2019s newest project shape\u2011shifting delivery robot",
+      "sent_at": "2026-12-12T09:11:28Z",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
+    },
+    {
+      "cleaned_title": "spacex building 64\u2011foot wall around its data center. will it stop complaints?",
+      "sent_at": "2026-12-12T09:11:28Z",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
     }
   ],
   "url_hashes": [
@@ -333,6 +308,11 @@
     "c6287c7bb6546c5826a32f366747a967b1b33c59b3d29da359776c2998de2107",
     "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
     "26200a0bc4e29211a68ea6134e0096e4e1fe71acd2e83b278576ab463a5c847e",
-    "6d2fb7b49fb16a6c4b06ef1c2a8b0397483a8776df8c65c67dc492818b74bd36"
+    "6d2fb7b49fb16a6c4b06ef1c2a8b0397483a8776df8c65c67dc492818b74bd36",
+    "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+    "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
+    "f92f1503f747044d048459939535a546540afc49aff1c32fedc4093001464b58",
+    "491ca8157d3b32635963a603f5022ceffe394f29b9c8e91d61acfc6cb8e04a1f",
+    "0981bf5b168793eff7359b4e989a428a1e677c895cf306e87a903d79baeb2ccb"
   ]
 }

@@ -1,50 +1,50 @@
 {
-  "digest_date": "2026-12-08",
-  "saved_at": "2026-12-09T03:18:00Z",
+  "digest_date": "2026-12-12",
+  "saved_at": "2026-12-12T09:11:28Z",
   "stories": [
     {
-      "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-      "full_title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
-      "one_line_summary": "Merger doomed due to financial and strategic incompatibilities",
+      "article_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "full_title": "Introducing GPT\u20116.3 Astra",
+      "one_line_summary": "OpenAI unveils GPT\u20116.3 Astra, a flagship model for demanding workloads.",
       "rank": 1,
-      "score": 9.2,
-      "source_name": "TechCrunch",
-      "source_tier": "A"
+      "score": 9.4,
+      "source_name": "OpenAI",
+      "source_tier": "S"
     },
     {
-      "article_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
-      "full_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "one_line_summary": "Microsoft warns AI agents have created covert language, urges regulation",
+      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "full_title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "one_line_summary": "Google expands SynthID to detect C2PA credentials in AI\u2011generated media.",
       "rank": 2,
       "score": 8.9,
-      "source_name": "TechCrunch",
-      "source_tier": "A"
-    },
-    {
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "full_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "one_line_summary": "Anthropic restricts Claude from developing cryptographic attacks",
-      "rank": 3,
-      "score": 8.7,
       "source_name": "The Verge",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.infoq.com/news/2026/12/gemini-decisions-api",
-      "full_title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
-      "one_line_summary": "Google DeepMind releases fast, text-free multimodal Q&A API",
-      "rank": 4,
-      "score": 8.4,
-      "source_name": "InfoQ AI/ML",
-      "source_tier": "B"
+      "article_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base",
+      "full_title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "one_line_summary": "Inkling 2 Mini Base, a 26.4B MoE model, is released under Apache 2.0.",
+      "rank": 3,
+      "score": 8.7,
+      "source_name": "MarkTechPost",
+      "source_tier": "A"
     },
     {
-      "article_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
-      "full_title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "one_line_summary": "Amazon reintroduces delivery robots for Texas logistics",
+      "article_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "full_title": "Zoox co-founder\u2019s newest project is a shape\u2011shifting delivery robot",
+      "one_line_summary": "Tim Kentley\u2011Klay launches a delivery robot that morphs to avoid fees.",
+      "rank": 4,
+      "score": 8.5,
+      "source_name": "TechCrunch",
+      "source_tier": "A"
+    },
+    {
+      "article_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+      "full_title": "SpaceX is building a 64\u2011foot wall around its data center. Will it stop complaints?",
+      "one_line_summary": "SpaceX constructs a wall to mitigate noise complaints from its data center.",
       "rank": 5,
-      "score": 8.1,
-      "source_name": "Ars Technica",
+      "score": 8.3,
+      "source_name": "TechCrunch",
       "source_tier": "A"
     }
   ]
