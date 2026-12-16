@@ -47,6 +47,10 @@
     {
       "hash": "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
       "posted_at": "2026-12-09T23:10:49Z"
+    },
+    {
+      "hash": "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
+      "posted_at": "2026-12-16T18:42:36Z"
     }
   ],
   "hashes": [
@@ -54,6 +58,7 @@
     "328423d917a01424e6835aa2858655ed853f06e1df3cb83f239299deb362b5e4",
     "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d",
     "9f19183b29edeb233bebaa5287629f6dfcbac6bf7b423e303837da05f138f4ef",
+    "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
     "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
     "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f",
     "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
@@ -135,6 +140,12 @@
       "posted_at": "2026-12-09T23:10:49Z",
       "score": 9.5,
       "source": "Google AI"
+    },
+    {
+      "cleaned_title": "you can talk muse meta s ai smart glasses now",
+      "posted_at": "2026-12-16T18:42:36Z",
+      "score": 9.0,
+      "source": "The Verge"
     }
   ]
 }
