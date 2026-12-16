@@ -1,22 +1,6 @@
 {
   "hash_records": [
     {
-      "hash": "d554968d531128e76419281c0ea7456dcebd0d8097b10d474bbe70e9afb4943e",
-      "posted_at": "2026-11-12T10:08:29Z"
-    },
-    {
-      "hash": "e730f1fd52f7736c70d170a7ee213913b4e98ded4ffeb0ca445e838de2316d11",
-      "posted_at": "2026-11-12T15:39:58Z"
-    },
-    {
-      "hash": "ab23a7fa21e24fb3c24226790bb08f711e3c8669c84a5666d3351f7cbde7aa1f",
-      "posted_at": "2026-11-12T22:29:21Z"
-    },
-    {
-      "hash": "96c7f67bef86f8316048a87fd511efdf23e6f81e02406769c1ce381b73c81b1f",
-      "posted_at": "2026-11-13T17:36:15Z"
-    },
-    {
       "hash": "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d",
       "posted_at": "2026-11-17T18:54:39Z"
     },
@@ -69,45 +53,17 @@
     "0191a8cf5007a7e305ee6ecc84767aeda711b30a6ec196d8a24db74bf6e9ec9a",
     "328423d917a01424e6835aa2858655ed853f06e1df3cb83f239299deb362b5e4",
     "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d",
-    "96c7f67bef86f8316048a87fd511efdf23e6f81e02406769c1ce381b73c81b1f",
     "9f19183b29edeb233bebaa5287629f6dfcbac6bf7b423e303837da05f138f4ef",
     "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
-    "ab23a7fa21e24fb3c24226790bb08f711e3c8669c84a5666d3351f7cbde7aa1f",
     "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f",
     "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
-    "d554968d531128e76419281c0ea7456dcebd0d8097b10d474bbe70e9afb4943e",
     "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
-    "e730f1fd52f7736c70d170a7ee213913b4e98ded4ffeb0ca445e838de2316d11",
     "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d",
     "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
     "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a"
   ],
   "recent_titles": [
-    {
-      "cleaned_title": "ibm ibm quantum nighthawk r3 processor support 10k quantum operations 520 programmable qubits",
-      "posted_at": "2026-11-12T10:08:29Z",
-      "score": 9.0,
-      "source": "MarkTechPost"
-    },
-    {
-      "cleaned_title": "google pushes privacy angle as gemini powered smartglasses debut starting at 395",
-      "posted_at": "2026-11-12T15:39:58Z",
-      "score": 9.0,
-      "source": "Ars Technica"
-    },
-    {
-      "cleaned_title": "muse can now place calls u s businesses if you pay",
-      "posted_at": "2026-11-12T22:29:21Z",
-      "score": 9.5,
-      "source": "TechCrunch"
-    },
-    {
-      "cleaned_title": "xybench helping problem behind question",
-      "posted_at": "2026-11-13T17:36:15Z",
-      "score": 9.5,
-      "source": "HuggingFace"
-    },
     {
       "cleaned_title": "microsoft salesforce announce copilotforce bringing trusted customer context action into microsoft ai experiences",
       "posted_at": "2026-11-17T18:54:39Z",
