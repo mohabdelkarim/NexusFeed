@@ -1,51 +1,51 @@
 {
-  "digest_date": "2026-12-12",
-  "saved_at": "2026-12-12T09:11:28Z",
+  "digest_date": "2026-12-16",
+  "saved_at": "2026-12-16T08:22:35Z",
   "stories": [
     {
-      "article_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "full_title": "Introducing GPT\u20116.3 Astra",
-      "one_line_summary": "OpenAI unveils GPT\u20116.3 Astra, a flagship model for demanding workloads.",
+      "article_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "full_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "one_line_summary": "NVIDIA releases tabular language model enabling LLMs to learn from structured data",
       "rank": 1,
-      "score": 9.4,
-      "source_name": "OpenAI",
+      "score": 9.5,
+      "source_name": "HuggingFace",
       "source_tier": "S"
     },
     {
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "full_title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
-      "one_line_summary": "Google expands SynthID to detect C2PA credentials in AI\u2011generated media.",
+      "article_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "full_title": "A more helpful creative agent in Google Flow",
+      "one_line_summary": "Google launches Flow, a creative agent that enhances content generation",
       "rank": 2,
-      "score": 8.9,
+      "score": 9.2,
+      "source_name": "Google AI",
+      "source_tier": "S"
+    },
+    {
+      "article_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "full_title": "The New York Times reaches AI licensing deal with Google",
+      "one_line_summary": "NYT partners with Google to license articles for AI training",
+      "rank": 3,
+      "score": 8.7,
       "source_name": "The Verge",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base",
-      "full_title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-      "one_line_summary": "Inkling 2 Mini Base, a 26.4B MoE model, is released under Apache 2.0.",
-      "rank": 3,
-      "score": 8.7,
-      "source_name": "MarkTechPost",
-      "source_tier": "A"
-    },
-    {
-      "article_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-      "full_title": "Zoox co-founder\u2019s newest project is a shape\u2011shifting delivery robot",
-      "one_line_summary": "Tim Kentley\u2011Klay launches a delivery robot that morphs to avoid fees.",
+      "article_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "full_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "one_line_summary": "Allstate blames AI-driven attacks for widespread outage",
       "rank": 4,
-      "score": 8.5,
+      "score": 8.4,
       "source_name": "TechCrunch",
       "source_tier": "A"
     },
     {
-      "article_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
-      "full_title": "SpaceX is building a 64\u2011foot wall around its data center. Will it stop complaints?",
-      "one_line_summary": "SpaceX constructs a wall to mitigate noise complaints from its data center.",
+      "article_url": "https://www.infoq.com/news/2026/12/cloudflare-git",
+      "full_title": "Scaling Git for Agents: Inside Cloudflare\u2019s 40 Million Repository Architecture",
+      "one_line_summary": "Cloudflare scales Git hosting to 40M repos in 90 days",
       "rank": 5,
-      "score": 8.3,
-      "source_name": "TechCrunch",
-      "source_tier": "A"
+      "score": 7.9,
+      "source_name": "InfoQ AI/ML",
+      "source_tier": "B"
     }
   ]
 }

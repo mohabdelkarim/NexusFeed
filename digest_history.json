@@ -1,31 +1,6 @@
 {
   "recent_titles": [
     {
-      "cleaned_title": "elon musk\u2019s tesla-spacex mega-merger was never going add up",
-      "sent_at": "2026-12-09T03:18:00Z",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up"
-    },
-    {
-      "cleaned_title": "microsoft: agents evade humans, invented their own language, calls laws restrict dangers",
-      "sent_at": "2026-12-09T03:18:00Z",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
-    },
-    {
-      "cleaned_title": "anthropic blocks claude cybersecurity research that could crack encryption",
-      "sent_at": "2026-12-09T03:18:00Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-    },
-    {
-      "cleaned_title": "gemini decisions api answers questions multimodal inputs milliseconds without generating text",
-      "sent_at": "2026-12-09T03:18:00Z",
-      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api"
-    },
-    {
-      "cleaned_title": "amazon rolls out delivery robots again deliveries texas customers",
-      "sent_at": "2026-12-09T03:18:00Z",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers"
-    },
-    {
       "cleaned_title": "introducing gpt\u20116.3 astra",
       "sent_at": "2026-12-12T09:11:28Z",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
@@ -49,6 +24,31 @@
       "cleaned_title": "spacex building 64\u2011foot wall around its data center. will it stop complaints?",
       "sent_at": "2026-12-12T09:11:28Z",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+    },
+    {
+      "cleaned_title": "nvidia kumo-labs tabular language prediction model brings tabular in-context learning llms",
+      "sent_at": "2026-12-16T08:22:35Z",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "cleaned_title": "more helpful creative agent google flow",
+      "sent_at": "2026-12-16T08:22:35Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"
+    },
+    {
+      "cleaned_title": "york times reaches licensing deal google",
+      "sent_at": "2026-12-16T08:22:35Z",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "cleaned_title": "allstate finally admits massive tech outage was caused ai-driven cyberattacks",
+      "sent_at": "2026-12-16T08:22:35Z",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+    },
+    {
+      "cleaned_title": "scaling git agents: inside cloudflare\u2019s 40 million repository architecture",
+      "sent_at": "2026-12-16T08:22:35Z",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-git"
     }
   ],
   "url_hashes": [
@@ -313,6 +313,11 @@
     "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
     "f92f1503f747044d048459939535a546540afc49aff1c32fedc4093001464b58",
     "491ca8157d3b32635963a603f5022ceffe394f29b9c8e91d61acfc6cb8e04a1f",
-    "0981bf5b168793eff7359b4e989a428a1e677c895cf306e87a903d79baeb2ccb"
+    "0981bf5b168793eff7359b4e989a428a1e677c895cf306e87a903d79baeb2ccb",
+    "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584",
+    "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
+    "ab546075fe29a37cfcc9507e4929cec1ea5a8734ab823443a0e0dd03fa07d3fd",
+    "30311b347e62b076f39ffe62c122185cc96841cc679ac4ae451c1597f75b28f9",
+    "53b3e1f45b39e02bbff5f61e5d985dfa33e67656139733f2e32a9964cad9dfbf"
   ]
 }
