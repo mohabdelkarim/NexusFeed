@@ -1,5 +1,27 @@
 [
   {
+    "authoritative_score": 8.5,
+    "canonical_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "published_at": "2026-12-17T13:30:00Z",
+    "saved_at": "2026-12-17T13:53:09Z",
+    "score": {
+      "freshness_score": 2.0,
+      "impact_score": 2.5,
+      "novelty_score": 2.5,
+      "reason": "New research on AI agent liability, high impact, fresh, source A",
+      "red_flag": false,
+      "red_flag_reason": null,
+      "source_score": 1.5,
+      "total_score": 8.5
+    },
+    "source": "The Verge",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institution...",
+    "tier": "A",
+    "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "url_hash": "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24"
+  },
+  {
     "authoritative_score": 9.0,
     "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
     "published_at": "2026-12-16T18:30:00Z",
@@ -416,27 +438,5 @@
     "title": "AI Is Dead. Organoids Are Alive",
     "url": "https://www.wired.com/story/organoids-lab-grown-brains-neural-networks",
     "url_hash": "eb359392cfb3b76fb6e44e8d2f8d4f71ceaeddd289b91d44376d46ab544f8a34"
-  },
-  {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/976948/openai-astra-model-pause-critical-cyber-capabilities",
-    "published_at": "2026-08-07T18:40:34Z",
-    "saved_at": "2026-08-07T21:38:42Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "The article reports on a significant development in AI research, with potential implications for the broader tech industry.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
-    },
-    "source": "The Verge",
-    "summary": "OpenAI says it is pausing \"internal activities\" around an in-development AI model, Astra, because it doesn't yet meet new security standards the company is putting in place. The announcement follows its recent disclosure that OpenAI models accidentally hacked Hugging Face. Anthropic and Meta have a...",
-    "tier": "A",
-    "title": "OpenAI puts the brakes on a new model because it\u2019s supposedly too powerful",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/976948/openai-astra-model-pause-critical-cyber-capabilities",
-    "url_hash": "557e0bfc0113e2a7221554189f860b018b7d198d60f585241cc6f9f81b065095"
   }
 ]
