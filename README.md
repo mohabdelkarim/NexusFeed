@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)  
+> HuggingFace · Dec 17
+
 > [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)  
 > The Verge · Dec 17
 
@@ -53,9 +56,6 @@
 
 > [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response)  
 > MarkTechPost · Dec 02
-
-> [The absolute best Black Friday deals we’ve found (so far)](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas)  
-> The Verge · Nov 27
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
 

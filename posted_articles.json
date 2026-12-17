@@ -1,10 +1,6 @@
 {
   "hash_records": [
     {
-      "hash": "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d",
-      "posted_at": "2026-11-17T18:54:39Z"
-    },
-    {
       "hash": "0191a8cf5007a7e305ee6ecc84767aeda711b30a6ec196d8a24db74bf6e9ec9a",
       "posted_at": "2026-11-18T17:00:20Z"
     },
@@ -55,10 +51,15 @@
     {
       "hash": "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
       "posted_at": "2026-12-17T13:53:09Z"
+    },
+    {
+      "hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
+      "posted_at": "2026-12-17T19:27:50Z"
     }
   ],
   "hashes": [
     "0191a8cf5007a7e305ee6ecc84767aeda711b30a6ec196d8a24db74bf6e9ec9a",
+    "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
     "328423d917a01424e6835aa2858655ed853f06e1df3cb83f239299deb362b5e4",
     "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
     "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d",
@@ -69,17 +70,10 @@
     "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
     "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
-    "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d",
     "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
     "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a"
   ],
   "recent_titles": [
-    {
-      "cleaned_title": "microsoft salesforce announce copilotforce bringing trusted customer context action into microsoft ai experiences",
-      "posted_at": "2026-11-17T18:54:39Z",
-      "score": 9.5,
-      "source": "Microsoft AI"
-    },
     {
       "cleaned_title": "gemini app is now available lower memory android devices",
       "posted_at": "2026-11-18T17:00:20Z",
@@ -157,6 +151,12 @@
       "posted_at": "2026-12-17T13:53:09Z",
       "score": 8.5,
       "source": "The Verge"
+    },
+    {
+      "cleaned_title": "adding segmentation text free pointing vllm molmo 3",
+      "posted_at": "2026-12-17T19:27:50Z",
+      "score": 10.0,
+      "source": "HuggingFace"
     }
   ]
 }
