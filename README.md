@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)  
+> HuggingFace · Dec 17
+
 > [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt)  
 > TechCrunch · Dec 18
 
@@ -53,9 +56,6 @@
 
 > [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model)  
 > MarkTechPost · Dec 04
-
-> [Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation)  
-> InfoQ AI/ML · Dec 03
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
 

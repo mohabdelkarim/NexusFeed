@@ -1,29 +1,6 @@
 {
   "date": "2026-12-18",
-  "last_post_time": "2026-12-18T16:08:03Z",
-  "pending_best": {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "cleaned_title": "fine tuning nvidia nemotron 3 5 decision model handoff agents",
-    "index": 1,
-    "published_at": "2026-12-17T22:51:03Z",
-    "saved_at": "2026-12-17T23:59:38Z",
-    "score": {
-      "freshness_score": 1.5,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "Research with broad impact and fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 8.5
-    },
-    "source": "HuggingFace",
-    "summary": "",
-    "tier": "S",
-    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "url_hash": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a"
-  },
-  "posts_today": 1
+  "last_post_time": "2026-12-18T21:48:02Z",
+  "pending_best": null,
+  "posts_today": 2
 }
