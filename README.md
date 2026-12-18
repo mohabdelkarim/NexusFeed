@@ -33,6 +33,9 @@
 
 <p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
 
+> [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt)  
+> TechCrunch · Dec 18
+
 > [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)  
 > HuggingFace · Dec 17
 
@@ -53,9 +56,6 @@
 
 > [Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation)  
 > InfoQ AI/ML · Dec 03
-
-> [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response)  
-> MarkTechPost · Dec 02
 
 <p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
 

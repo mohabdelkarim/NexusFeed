@@ -55,6 +55,10 @@
     {
       "hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
       "posted_at": "2026-12-17T19:27:50Z"
+    },
+    {
+      "hash": "536ab1248283decb8eb597aa718ab9449d9d15521c5adf126b7778bd2eae884f",
+      "posted_at": "2026-12-18T16:08:03Z"
     }
   ],
   "hashes": [
@@ -63,6 +67,7 @@
     "328423d917a01424e6835aa2858655ed853f06e1df3cb83f239299deb362b5e4",
     "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
     "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d",
+    "536ab1248283decb8eb597aa718ab9449d9d15521c5adf126b7778bd2eae884f",
     "9f19183b29edeb233bebaa5287629f6dfcbac6bf7b423e303837da05f138f4ef",
     "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
     "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
@@ -157,6 +162,12 @@
       "posted_at": "2026-12-17T19:27:50Z",
       "score": 10.0,
       "source": "HuggingFace"
+    },
+    {
+      "cleaned_title": "openai adds live video chat chatgpt",
+      "posted_at": "2026-12-18T16:08:03Z",
+      "score": 9.0,
+      "source": "TechCrunch"
     }
   ]
 }

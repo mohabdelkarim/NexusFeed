@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "last_post_time": "2026-12-17T19:27:50Z",
+  "date": "2026-12-18",
+  "last_post_time": "2026-12-18T16:08:03Z",
   "pending_best": {
     "authoritative_score": 8.5,
     "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -25,5 +25,5 @@
     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "url_hash": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a"
   },
-  "posts_today": 2
+  "posts_today": 1
 }
