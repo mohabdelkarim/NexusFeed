@@ -49,6 +49,31 @@
       "cleaned_title": "scaling git agents: inside cloudflare\u2019s 40 million repository architecture",
       "sent_at": "2026-12-16T08:22:35Z",
       "url": "https://www.infoq.com/news/2026/12/cloudflare-git"
+    },
+    {
+      "cleaned_title": "google\u2019s 2026 year review: research breakthroughs agentic era",
+      "sent_at": "2026-12-18T21:38:06Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+    },
+    {
+      "cleaned_title": "anthropic wants pace development. wall street betting acceleration.",
+      "sent_at": "2026-12-18T21:38:06Z",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+    },
+    {
+      "cleaned_title": "drone swarm talks like dolphins hide military comms while hunting subs",
+      "sent_at": "2026-12-18T21:38:06Z",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs"
+    },
+    {
+      "cleaned_title": "gemini helium available today, replacing month-old gemini 4 hydrogen",
+      "sent_at": "2026-12-18T21:38:06Z",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option"
+    },
+    {
+      "cleaned_title": "redis confirms github breach: hijacked accounts hit signing key",
+      "sent_at": "2026-12-18T21:38:06Z",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
     }
   ],
   "url_hashes": [
@@ -318,6 +343,11 @@
     "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
     "ab546075fe29a37cfcc9507e4929cec1ea5a8734ab823443a0e0dd03fa07d3fd",
     "30311b347e62b076f39ffe62c122185cc96841cc679ac4ae451c1597f75b28f9",
-    "53b3e1f45b39e02bbff5f61e5d985dfa33e67656139733f2e32a9964cad9dfbf"
+    "53b3e1f45b39e02bbff5f61e5d985dfa33e67656139733f2e32a9964cad9dfbf",
+    "4f3661a5955767928c8c801bcc573ca9ebac4a3959326534f2cb0a4cb9808a3b",
+    "fa60cc525b0186adad5bcebe6f22f63f6789dd204eb478360fd5e6603dba0e4a",
+    "e5289e3843955dea23896663feed5a90619cdd0a0c825f641ddd02775eb82dc2",
+    "6dbaaf2820c5bc2b81d7cc280a6d299b382d4b08d5134058855d29751701932e",
+    "8d76e4de44fb72688dc7fff65744bc0f6b7d1e5366f9009c8d7ef65687871e7a"
   ]
 }

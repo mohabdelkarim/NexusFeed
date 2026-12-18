@@ -1,51 +1,51 @@
 {
-  "digest_date": "2026-12-16",
-  "saved_at": "2026-12-16T08:22:35Z",
+  "digest_date": "2026-12-18",
+  "saved_at": "2026-12-18T21:38:06Z",
   "stories": [
     {
-      "article_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "full_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "one_line_summary": "NVIDIA releases tabular language model enabling LLMs to learn from structured data",
+      "article_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "full_title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "one_line_summary": "Google summarizes 2026 AI milestones, highlighting Gemini Neon, Gemma 4, and agentic research",
       "rank": 1,
       "score": 9.5,
-      "source_name": "HuggingFace",
-      "source_tier": "S"
-    },
-    {
-      "article_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "full_title": "A more helpful creative agent in Google Flow",
-      "one_line_summary": "Google launches Flow, a creative agent that enhances content generation",
-      "rank": 2,
-      "score": 9.2,
       "source_name": "Google AI",
       "source_tier": "S"
     },
     {
-      "article_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "full_title": "The New York Times reaches AI licensing deal with Google",
-      "one_line_summary": "NYT partners with Google to license articles for AI training",
-      "rank": 3,
+      "article_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "full_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "one_line_summary": "Wall Street projects trillion-dollar revenues for Anthropic amid calls to slow AI progress",
+      "rank": 2,
       "score": 8.7,
-      "source_name": "The Verge",
-      "source_tier": "A"
-    },
-    {
-      "article_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "full_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "one_line_summary": "Allstate blames AI-driven attacks for widespread outage",
-      "rank": 4,
-      "score": 8.4,
       "source_name": "TechCrunch",
       "source_tier": "A"
     },
     {
-      "article_url": "https://www.infoq.com/news/2026/12/cloudflare-git",
-      "full_title": "Scaling Git for Agents: Inside Cloudflare\u2019s 40 Million Repository Architecture",
-      "one_line_summary": "Cloudflare scales Git hosting to 40M repos in 90 days",
+      "article_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+      "full_title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "one_line_summary": "Europe purchases Greyshark drones that mimic dolphin chatter to conceal naval communications",
+      "rank": 3,
+      "score": 8.3,
+      "source_name": "Ars Technica",
+      "source_tier": "A"
+    },
+    {
+      "article_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "full_title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "one_line_summary": "Google launches Gemini Helium, a lighter, faster model surpassing Gemini Hydrogen",
+      "rank": 4,
+      "score": 8.0,
+      "source_name": "Ars Technica",
+      "source_tier": "A"
+    },
+    {
+      "article_url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "full_title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "one_line_summary": "GitHub\u2019s package signing key compromised after account hijackings at Redis",
       "rank": 5,
-      "score": 7.9,
-      "source_name": "InfoQ AI/ML",
-      "source_tier": "B"
+      "score": 7.2,
+      "source_name": "Hacker News",
+      "source_tier": "C"
     }
   ]
 }
