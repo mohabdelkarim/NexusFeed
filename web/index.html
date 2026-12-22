@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+<title>{{name}}: {{tagline}}</title>
+<meta name="description" content="{{tagline}}. Every story is scored; only {{gate}} out of 10 and above gets published.">
+<meta property="og:title" content="{{name}}">
+<meta property="og:description" content="{{tagline}}">
+<meta property="og:url" content="{{site}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{site}}social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{name}}" href="feed.xml">
+<link rel="alternate" type="application/feed+json" title="{{name}}" href="feed.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#stories">Skip to stories</a>
+<header>
+  <h1>{{name}}</h1>
+  <p>{{tagline}}. {{feeds}} sources are read several times a day, and a story appears here only if it scores {{gate}} out of 10.</p>
+  <nav aria-label="Subscribe and source">
+    <a href="feed.xml">Subscribe by RSS</a>
+    <a href="feed.json">JSON feed</a>
+    <a href="{{repo}}">Code on GitHub</a>
+  </nav>
+  <ul class="legend" aria-label="Parts of a score">{{legend}}<li><i class="gate"></i>Bar to clear</li></ul>
+</header>
+<div class="layout">
+<main id="stories">{{stories}}</main>
+{{digest}}
+</div>
+<footer><p>Scores for relevance, novelty and impact come from a language model and can be wrong. Read the source before relying on a story.</p></footer>
+</body>
+</html>

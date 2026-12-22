@@ -1,20 +1,16 @@
 [
   {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "note": "",
     "published_at": "2026-12-17T22:51:03Z",
     "saved_at": "2026-12-18T21:48:02Z",
     "score": {
-      "freshness_score": 1.5,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "Research with broad impact and fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 8.5
+      "freshness": 1.5,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 2.0,
+      "total": 8.5
     },
-    "source": "HuggingFace",
+    "source": "Hugging Face",
     "summary": "",
     "tier": "S",
     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -22,19 +18,15 @@
     "url_hash": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a"
   },
   {
-    "authoritative_score": 9.0,
-    "canonical_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+    "note": "",
     "published_at": "2026-12-18T16:00:00Z",
     "saved_at": "2026-12-18T16:08:03Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release, high impact, fresh, source A",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.0
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.0
     },
     "source": "TechCrunch",
     "summary": "The feature is powered by a new model called GPT-Live-1.2",
@@ -44,21 +36,17 @@
     "url_hash": "536ab1248283decb8eb597aa718ab9449d9d15521c5adf126b7778bd2eae884f"
   },
   {
-    "authoritative_score": 10.0,
-    "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "note": "",
     "published_at": "2026-12-17T19:24:18Z",
     "saved_at": "2026-12-17T19:27:50Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 3.0,
-      "novelty_score": 3.0,
-      "reason": "New release, everyone impacted, fresh, top-tier source.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 10.0
+      "freshness": 2.0,
+      "impact": 3.0,
+      "novelty": 3.0,
+      "source": 2.0,
+      "total": 10.0
     },
-    "source": "HuggingFace",
+    "source": "Hugging Face",
     "summary": "",
     "tier": "S",
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -66,19 +54,15 @@
     "url_hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2"
   },
   {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "note": "",
     "published_at": "2026-12-17T13:30:00Z",
     "saved_at": "2026-12-17T13:53:09Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 2.5,
-      "reason": "New research on AI agent liability, high impact, fresh, source A",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
     },
     "source": "The Verge",
     "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institution...",
@@ -88,19 +72,15 @@
     "url_hash": "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24"
   },
   {
-    "authoritative_score": 9.0,
-    "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "note": "",
     "published_at": "2026-12-16T18:30:00Z",
     "saved_at": "2026-12-16T18:42:36Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release with high impact and freshness",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.0
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.0
     },
     "source": "The Verge",
     "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [\u2026]",
@@ -110,19 +90,15 @@
     "url_hash": "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "note": "",
     "published_at": "2026-12-09T22:30:00Z",
     "saved_at": "2026-12-09T23:10:49Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release targeting developers",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 2.0,
+      "total": 9.5
     },
     "source": "Google AI",
     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -132,19 +108,15 @@
     "url_hash": "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13"
   },
   {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "note": "",
     "published_at": "2026-12-08T21:31:00Z",
     "saved_at": "2026-12-08T21:41:33Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 3.0,
-      "novelty_score": 2.0,
-      "reason": "Industry move blocking research, high impact, fresh, good source.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
+      "freshness": 2.0,
+      "impact": 3.0,
+      "novelty": 2.0,
+      "source": 1.5,
+      "total": 8.5
     },
     "source": "The Verge",
     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safegua...",
@@ -154,19 +126,15 @@
     "url_hash": "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3"
   },
   {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
+    "note": "",
     "published_at": "2026-12-04T05:28:03Z",
     "saved_at": "2026-12-04T18:52:51Z",
     "score": {
-      "freshness_score": 1.5,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release with broad impact and very fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
+      "freshness": 1.5,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 8.5
     },
     "source": "MarkTechPost",
     "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip L...",
@@ -176,19 +144,15 @@
     "url_hash": "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047"
   },
   {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.infoq.com/articles/scoring-ai-test-automation",
+    "note": "",
     "published_at": "2026-12-03T09:00:00Z",
     "saved_at": "2026-12-03T09:55:36Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release with broad developer impact and very fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.0,
-      "total_score": 8.5
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.0,
+      "total": 8.5
     },
     "source": "InfoQ AI/ML",
     "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and int...",
@@ -198,19 +162,15 @@
     "url_hash": "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response",
+    "note": "",
     "published_at": "2026-12-02T06:54:35Z",
     "saved_at": "2026-12-02T07:29:49Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 3.0,
-      "novelty_score": 3.0,
-      "reason": "New open model with high impact and freshness",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 3.0,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.5
     },
     "source": "MarkTechPost",
     "summary": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appear...",
@@ -220,43 +180,17 @@
     "url_hash": "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f"
   },
   {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "published_at": "2026-11-27T18:59:19Z",
-    "saved_at": "2026-11-27T19:24:25Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 3.0,
-      "novelty_score": 2.0,
-      "reason": "Industry move with broad impact and fresh release",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 8.5
-    },
-    "source": "The Verge",
-    "summary": "This year\u2019s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we\u2019ve seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can...",
-    "tier": "A",
-    "title": "The absolute best Black Friday deals we\u2019ve found (so far)",
-    "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "url_hash": "328423d917a01424e6835aa2858655ed853f06e1df3cb83f239299deb362b5e4"
-  },
-  {
-    "authoritative_score": 8.5,
-    "canonical_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "note": "",
     "published_at": "2026-11-26T11:37:17Z",
     "saved_at": "2026-11-26T17:24:52Z",
     "score": {
-      "freshness_score": 1.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "new release, broad impact, recent",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 8.5
+      "freshness": 1.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 2.0,
+      "total": 8.5
     },
-    "source": "HuggingFace",
+    "source": "Hugging Face",
     "summary": "",
     "tier": "S",
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -264,41 +198,15 @@
     "url_hash": "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b"
   },
   {
-    "authoritative_score": 9.0,
-    "canonical_url": "https://www.theverge.com/gadgets/1041460/fairphone-6-plus-repairable-phone-black-friday-2026-deal-sale",
-    "published_at": "2026-11-25T18:00:00Z",
-    "saved_at": "2026-11-25T18:30:19Z",
-    "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release, all devs impact, fresh, source A",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.0
-    },
-    "source": "The Verge",
-    "summary": "Unlike most smartphones, the Fairphone 6 Plus is designed for home repair, with easily replaceable parts that could help extend its lifespan well into the future. That makes its midrange price point easier to justify, especially now that it\u2019s dropped to a new low of $552.49 (about $98 off) at Amazo...",
-    "tier": "A",
-    "title": "The Fairphone 6 Plus is modular, repairable, and $100 off right now",
-    "url": "https://www.theverge.com/gadgets/1041460/fairphone-6-plus-repairable-phone-black-friday-2026-deal-sale",
-    "url_hash": "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d"
-  },
-  {
-    "authoritative_score": 9.0,
-    "canonical_url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
+    "note": "",
     "published_at": "2026-11-19T22:31:41Z",
     "saved_at": "2026-11-20T18:27:04Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release, broad dev impact.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.0
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.0
     },
     "source": "The Verge",
     "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to a job listing spotted by Bloomberg, which says Apple is looking for an engineer to lead the creation of an agentic...",
@@ -308,19 +216,15 @@
     "url_hash": "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
+    "note": "",
     "published_at": "2026-11-19T15:16:45Z",
     "saved_at": "2026-11-19T16:09:50Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 3.0,
-      "novelty_score": 3.0,
-      "reason": "New release with broad impact",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 3.0,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.5
     },
     "source": "The Verge",
     "summary": "ChatGPT can receive audio prompts from your microphone faster now with a Live Dictation feature that transcribes as you speak, rather than waiting until you finish recording. It's rolling out now globally on all ChatGPT plans on the web, desktop app, and iOS and Android apps. While using dictation...",
@@ -330,19 +234,15 @@
     "url_hash": "9f19183b29edeb233bebaa5287629f6dfcbac6bf7b423e303837da05f138f4ef"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+    "note": "",
     "published_at": "2026-11-18T17:00:00Z",
     "saved_at": "2026-11-18T17:00:20Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New release with broad developer impact and fresh source.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 2.0,
+      "total": 9.5
     },
     "source": "Google AI",
     "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
@@ -352,19 +252,15 @@
     "url_hash": "0191a8cf5007a7e305ee6ecc84767aeda711b30a6ec196d8a24db74bf6e9ec9a"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences",
+    "note": "",
     "published_at": "2026-11-17T18:10:16Z",
     "saved_at": "2026-11-17T18:54:39Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New Copilotforce release, high impact, fresh.",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 2.0,
+      "total": 9.5
     },
     "source": "Microsoft AI",
     "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences appeared first on Source .",
@@ -374,21 +270,17 @@
     "url_hash": "e79a48d758a8669941527cae8aa3ab022bdf48ef69078dbd819c56653a31327d"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://huggingface.co/blog/allenai/xybench",
+    "note": "",
     "published_at": "2026-11-13T17:02:35Z",
     "saved_at": "2026-11-13T17:36:15Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New benchmark release relevant to all developers",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 2.0,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 2.0,
+      "total": 9.5
     },
-    "source": "HuggingFace",
+    "source": "Hugging Face",
     "summary": "",
     "tier": "S",
     "title": "XYBench: Helping with the problem behind the question",
@@ -396,19 +288,15 @@
     "url_hash": "96c7f67bef86f8316048a87fd511efdf23e6f81e02406769c1ce381b73c81b1f"
   },
   {
-    "authoritative_score": 9.5,
-    "canonical_url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay",
+    "note": "",
     "published_at": "2026-11-12T22:22:28Z",
     "saved_at": "2026-11-12T22:29:21Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 3.0,
-      "novelty_score": 3.0,
-      "reason": "New release with broad impact and fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.5
+      "freshness": 2.0,
+      "impact": 3.0,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.5
     },
     "source": "TechCrunch",
     "summary": "Muse's AI can now place outbound calls to US businesses \u2014 but it's not free.",
@@ -418,19 +306,15 @@
     "url_hash": "ab23a7fa21e24fb3c24226790bb08f711e3c8669c84a5666d3351f7cbde7aa1f"
   },
   {
-    "authoritative_score": 9.0,
-    "canonical_url": "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395",
+    "note": "",
     "published_at": "2026-11-12T14:50:17Z",
     "saved_at": "2026-11-12T15:39:58Z",
     "score": {
-      "freshness_score": 2.0,
-      "impact_score": 2.5,
-      "novelty_score": 3.0,
-      "reason": "New product release, high impact, very fresh",
-      "red_flag": false,
-      "red_flag_reason": null,
-      "source_score": 1.5,
-      "total_score": 9.0
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.0
     },
     "source": "Ars Technica",
     "summary": "The first Gemini smartglasses are a collab between Google, Samsung, Gentle Monster, and Warby Parker.",
@@ -438,5 +322,167 @@
     "title": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
     "url": "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395",
     "url_hash": "e730f1fd52f7736c70d170a7ee213913b4e98ded4ffeb0ca445e838de2316d11"
+  },
+  {
+    "note": "",
+    "published_at": "2026-11-12T08:42:21Z",
+    "saved_at": "2026-11-12T10:08:29Z",
+    "score": {
+      "freshness": 1.5,
+      "impact": 3.0,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.0
+    },
+    "source": "MarkTechPost",
+    "summary": "IBM announced Quantum Nighthawk r3, a 520-qubit processor designed for 10,000 quantum operations. 2 r3 chips will link into a 1,040-qubit system in 2027, while Nighthawk r2 already posts up to 19x speedups over Heron. The post IBM Announces IBM Quantum Nighthawk r3: A New Processor to Support 10k Q...",
+    "tier": "A",
+    "title": "IBM Announces IBM Quantum Nighthawk r3: A New Processor to Support 10k Quantum Operations on 520 Programmable Qubits",
+    "url": "https://www.marktechpost.com/2026/11/12/ibm-quantum-nighthawk-r3-520-qubits-1040-qubit-system-2027",
+    "url_hash": "d554968d531128e76419281c0ea7456dcebd0d8097b10d474bbe70e9afb4943e"
+  },
+  {
+    "note": "",
+    "published_at": "2026-08-11T17:00:00Z",
+    "saved_at": "2026-08-11T18:09:30Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 2.0,
+      "total": 9.0
+    },
+    "source": "Google AI",
+    "summary": "AMIE promotional video",
+    "tier": "S",
+    "title": "AMIE, our research medical AI system, demonstrates real-time clinical video consultation capabilities in a first-of-its-kind study.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations",
+    "url_hash": "89df3427e525131aaaac50888389b5a09475c7e1001e5ab9fb1744efb73cc88b"
+  },
+  {
+    "note": "",
+    "published_at": "2026-08-11T10:00:00Z",
+    "saved_at": "2026-08-11T10:13:48Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "Wired AI",
+    "summary": "Mini human brains are being grown in labs all over the world. Soon, they could outthink neural networks.",
+    "tier": "A",
+    "title": "AI Is Dead. Organoids Are Alive",
+    "url": "https://www.wired.com/story/organoids-lab-grown-brains-neural-networks",
+    "url_hash": "9e58e652078e09602d8beaa6e2f8a26986df1f685cbe666251447c81187f6f5f"
+  },
+  {
+    "note": "",
+    "published_at": "2026-08-07T18:40:34Z",
+    "saved_at": "2026-08-07T21:38:42Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "The Verge",
+    "summary": "OpenAI says it is pausing \"internal activities\" around an in-development AI model, Astra, because it doesn't yet meet new security standards the company is putting in place. The announcement follows its recent disclosure that OpenAI models accidentally hacked Hugging Face. Anthropic and Meta have a...",
+    "tier": "A",
+    "title": "OpenAI puts the brakes on a new model because it\u2019s supposedly too powerful",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/976948/openai-astra-model-pause-critical-cyber-capabilities",
+    "url_hash": "557e0bfc0113e2a7221554189f860b018b7d198d60f585241cc6f9f81b065095"
+  },
+  {
+    "note": "",
+    "published_at": "2026-08-07T14:13:57Z",
+    "saved_at": "2026-08-07T14:17:30Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "Wired AI",
+    "summary": "The use of AI systems to create viruses opens up new possibilities for combating bacterial resistance. It also raises concerns about the pace at which technology is outstripping regulation.",
+    "tier": "A",
+    "title": "Scientists Used AI to Create 16 New Viruses",
+    "url": "https://www.wired.com/story/scientists-used-ai-to-create-16-new-viruses",
+    "url_hash": "cce37bc096078dc1ce0d2d6ce8211f1b45bcfccd97eff62d6a8ff6d621079914"
+  },
+  {
+    "note": "",
+    "published_at": "2026-07-31T10:32:53Z",
+    "saved_at": "2026-07-31T11:49:36Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "MarkTechPost",
+    "summary": "JetBrains Research has open-sourced KotlinLLM under the Apache License 2.0. The IntelliJ IDEA plugin prototype adds Smart macros, asLlm and mockLlm, whose bodies are generated Kotlin source rather than live model calls. The plugin captures runtime values through JDI, asks an LLM agent for a narrow...",
+    "tier": "A",
+    "title": "JetBrains Open-Sources KotlinLLM: Smart Macros That Generate Kotlin Source Code at Runtime and Hot-Reload It Through JDI",
+    "url": "https://www.marktechpost.com/2026/07/31/jetbrains-research-open-sources-kotlinllm-intellij-plugin-kotlin-runtime-llm",
+    "url_hash": "07d16ccefe45609e2d725a3d6b23e75dab4b0bf8f1bedf18bfe897d32c4419c3"
+  },
+  {
+    "note": "",
+    "published_at": "2026-07-14T17:18:11Z",
+    "saved_at": "2026-07-14T17:54:12Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "The Verge",
+    "summary": "A group of 26 former Meta employees is suing the company over claims that it used AI tools to unfairly target workers on leave with layoffs, as reported earlier by Reuters. In the lawsuit, the employees allege Meta determined which workers to dismiss based on performance data collected by a \"conste...",
+    "tier": "A",
+    "title": "Meta accused of using biased AI targeting for mass layoffs",
+    "url": "https://www.theverge.com/tech/965486/meta-lawsuit-former-employees-ai-layoffs",
+    "url_hash": "299bc3d1cdce6c01cba82bec83b9d3a61765a82308c0367c62b01e0f6c77f23e"
+  },
+  {
+    "note": "",
+    "published_at": "2026-07-14T14:06:47Z",
+    "saved_at": "2026-07-14T14:13:24Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "TechCrunch",
+    "summary": "Spotify is rolling out a new AI-powered conversational feature that lets Premium subscribers chat with the app to discover music, podcasts, and audiobooks, and more.",
+    "tier": "A",
+    "title": "Spotify expands its AI push with a ChatGPT-like music assistant",
+    "url": "https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant",
+    "url_hash": "a3f2a58ad50da7dbeaca5ad23b7a6dae3c8df75a079b905d7b1f860711a17239"
+  },
+  {
+    "note": "",
+    "published_at": "2026-07-10T12:00:00Z",
+    "saved_at": "2026-07-10T12:40:23Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.0,
+      "total": 8.5
+    },
+    "source": "InfoQ AI/ML",
+    "summary": "The Linux Foundation has launched Akrites, a new industry-wide initiative aimed at defending the world's most critical open source software against a rapidly evolving generation of AI-enabled cyber threats. By Craig Risi",
+    "tier": "B",
+    "title": "Linux Foundation Launches Akrites to Protect Critical Open Source Software from AI-Powered Threats",
+    "url": "https://www.infoq.com/news/2026/07/akrites-open-source-ai-threats",
+    "url_hash": "2fdc90c8717cb2198ef5d90c80cacadb5d87780bf46b00de2f174979698ba2b1"
   }
 ]

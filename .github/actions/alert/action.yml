@@ -1,0 +1,24 @@
+name: Alert
+description: Open or update a GitHub issue (and Slack, if configured) when a workflow fails
+inputs:
+  token:
+    required: true
+  slack-webhook:
+    required: false
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        SLACK_WEBHOOK_URL: ${{ inputs.slack-webhook }}
+        RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      run: |
+        title="Workflow failing: $GITHUB_WORKFLOW"
+        number=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+        if [ -n "$number" ]; then
+          gh issue comment "$number" --body "Failed again: $RUN_URL"
+        else
+          gh issue create --title "$title" --label bug --body "See $RUN_URL. Close this issue once it is fixed."
+        fi
+        python slack_notify.py --text "CI failed: $GITHUB_WORKFLOW $RUN_URL" || true
