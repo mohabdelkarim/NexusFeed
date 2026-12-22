@@ -43,43 +43,33 @@ def note(item: dict) -> str:
     return truncate(text, 160)
 
 
-def meter(item: dict, config: Config) -> str:
-    parts = score_parts(item)
-    total = sum(parts.values())
-    label = f"Score {total:g} of 10: " + ", ".join(f"{k} {v:g}" for k, v in parts.items())
-    segments = "".join(f'<i class="{k}" style="width:{v * 10:g}%"></i>' for k, v in parts.items())
-    gate = config.rules["clear_score"] * 10
+def story(item: dict) -> str:
+    total = sum(score_parts(item).values())
+    detail = ", ".join(f"{part} {points:g}" for part, points in score_parts(item).items())
     return (
-        f'<span class="score"><span class="meter" role="img" aria-label="{label}" title="{label}">{segments}'
-        f'<b style="left:{gate:g}%"></b></span><span class="total">{total:g}</span></span>'
+        f'<li><a href="{esc(item["url"])}" rel="noopener">{esc(item.get("title"))}</a>'
+        f'<div><span>{esc(item.get("source"))}</span><span title="{detail}">{total:.1f}</span></div></li>'
     )
 
 
-def story(item: dict, config: Config) -> str:
-    text = note(item)
-    return (
-        f'<article><h3><a href="{esc(item["url"])}" rel="noopener">{esc(item.get("title"))}</a></h3>'
-        + (f"<p>{esc(text)}</p>" if text else "")
-        + f'<div class="meta"><span>{esc(item.get("source"))}</span>{meter(item, config)}</div></article>'
-    )
+def section(heading: str, rows: list[str]) -> str:
+    return f"<section><h2>{heading}</h2><ul>{''.join(rows)}</ul></section>"
 
 
 def page(items: list[dict], digest: dict, config: Config) -> str:
-    days = []
-    for day, group in groupby(items[:PAGE_LIMIT], key=lambda i: parse_time(i["saved_at"]).date()):
-        days.append(f"<section><h2>{day:%A %d %B %Y}</h2>{''.join(story(i, config) for i in group)}</section>")
-    top = "".join(
+    shown = items[:PAGE_LIMIT]
+    days = [
+        section(f"{day.day} {day:%b %Y}", [story(i) for i in group])
+        for day, group in groupby(shown, key=lambda i: parse_time(i["saved_at"]).date())
+    ]
+    # Digest picks that did not clear the bar; anything already listed above is left out.
+    listed = {i["url"] for i in shown}
+    extra = [
         f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s.get("title"))}</a>'
-        f"<p>{esc(s.get('note'))} <span>{esc(s.get('source'))}</span></p></li>"
+        f"<div><span>{esc(s.get('source'))}</span></div></li>"
         for s in digest.get("stories", [])
-        if is_safe_url(str(s.get("url", "")))
-    )
-    top_block = (
-        f'<aside aria-labelledby="top"><h2 id="top">Top five, {esc(digest.get("date"))}</h2><ol>{top}</ol></aside>'
-        if top
-        else ""
-    )
-    legend = "".join(f'<li><i class="{part}"></i>{part.capitalize()}</li>' for part in PARTS)
+        if is_safe_url(str(s.get("url", ""))) and s["url"] not in listed
+    ]
     template = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
     values = {
         "name": esc(config.name),
@@ -88,9 +78,8 @@ def page(items: list[dict], digest: dict, config: Config) -> str:
         "repo": esc(config.repo_url),
         "gate": f"{config.rules['clear_score']:g}",
         "feeds": str(len(config.feeds)),
-        "legend": legend,
-        "digest": top_block,
-        "stories": "".join(days) or "<p>Nothing has cleared the bar yet. Check back tomorrow.</p>",
+        "digest": section("Also worth reading", extra) if extra else "",
+        "stories": "".join(days) or "<p>No stories yet.</p>",
     }
     for key, value in values.items():
         template = template.replace("{{" + key + "}}", value)

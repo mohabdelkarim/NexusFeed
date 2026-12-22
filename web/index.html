@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'">
 <title>{{name}}: {{tagline}}</title>
-<meta name="description" content="{{tagline}}. Every story is scored; only {{gate}} out of 10 and above gets published.">
+<meta name="description" content="{{tagline}}, picked from {{feeds}} sources.">
 <meta property="og:title" content="{{name}}">
 <meta property="og:description" content="{{tagline}}">
 <meta property="og:url" content="{{site}}">
@@ -18,21 +18,17 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#stories">Skip to stories</a>
 <header>
   <h1>{{name}}</h1>
-  <p>{{tagline}}. {{feeds}} sources are read several times a day, and a story appears here only if it scores {{gate}} out of 10.</p>
-  <nav aria-label="Subscribe and source">
-    <a href="feed.xml">Subscribe by RSS</a>
-    <a href="feed.json">JSON feed</a>
-    <a href="{{repo}}">Code on GitHub</a>
-  </nav>
-  <ul class="legend" aria-label="Parts of a score">{{legend}}<li><i class="gate"></i>Bar to clear</li></ul>
+  <p>{{tagline}}</p>
+  <nav><a href="feed.xml">RSS</a> <a href="{{repo}}">GitHub</a></nav>
 </header>
-<div class="layout">
-<main id="stories">{{stories}}</main>
+<main>
+{{stories}}
 {{digest}}
-</div>
-<footer><p>Scores for relevance, novelty and impact come from a language model and can be wrong. Read the source before relying on a story.</p></footer>
+</main>
+<footer>
+  <p>Stories are picked automatically from {{feeds}} feeds. A language model and a few fixed rules score each one, and those with {{gate}} out of 10 or more are listed. <a href="{{repo}}#how-a-story-gets-published">How the scoring works</a></p>
+</footer>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # NexusFeed
 
-**The few AI and software stories worth a developer's time.** 16 sources are read several times a day, every story is scored, and only those at 8.5 out of 10 or above are published.
+**AI and software news for developers.** 16 sources are read several times a day, every story is scored, and only those at 8.5 out of 10 or above are published.
 
 [**Read the site**](https://mohabdelkarim.github.io/NexusFeed/) · [RSS](https://mohabdelkarim.github.io/NexusFeed/feed.xml) · [JSON feed](https://mohabdelkarim.github.io/NexusFeed/feed.json)
 
