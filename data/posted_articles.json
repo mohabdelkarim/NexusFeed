@@ -1,14 +1,6 @@
 {
   "hash_records": [
     {
-      "hash": "9f19183b29edeb233bebaa5287629f6dfcbac6bf7b423e303837da05f138f4ef",
-      "posted_at": "2026-11-19T16:09:50Z"
-    },
-    {
-      "hash": "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a",
-      "posted_at": "2026-11-20T18:27:04Z"
-    },
-    {
       "hash": "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d",
       "posted_at": "2026-11-25T18:30:19Z"
     },
@@ -59,6 +51,10 @@
     {
       "hash": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
       "posted_at": "2026-12-18T21:48:02Z"
+    },
+    {
+      "hash": "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf",
+      "posted_at": "2026-12-22T16:57:04Z"
     }
   ],
   "hashes": [
@@ -68,7 +64,6 @@
     "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
     "4f570faddc68b16cdd8fc9d7a2d4f29e9f6080759c5c50c1f81aadc92a26e99d",
     "536ab1248283decb8eb597aa718ab9449d9d15521c5adf126b7778bd2eae884f",
-    "9f19183b29edeb233bebaa5287629f6dfcbac6bf7b423e303837da05f138f4ef",
     "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
     "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
     "c6aa91084ff5323ce18e0c12300e693143f58941a076561880003010df56334f",
@@ -76,21 +71,9 @@
     "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
     "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
-    "f8133dc16aac0ad50d9028197181b9ddf0aad28ed07a39054323c47283007f3a"
+    "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf"
   ],
   "recent_titles": [
-    {
-      "cleaned_title": "chatgpt can transcribe as you speak now live dictation",
-      "posted_at": "2026-11-19T16:09:50Z",
-      "score": 9.5,
-      "source": "The Verge"
-    },
-    {
-      "cleaned_title": "apple is hiring engineers build its own ai agent",
-      "posted_at": "2026-11-20T18:27:04Z",
-      "score": 9.0,
-      "source": "The Verge"
-    },
     {
       "cleaned_title": "fairphone 6 plus is modular repairable 100 off right now",
       "posted_at": "2026-11-25T18:30:19Z",
@@ -168,6 +151,10 @@
       "posted_at": "2026-12-18T21:48:02Z",
       "score": 8.5,
       "source": "HuggingFace"
+    },
+    {
+      "cleaned_title": "cognition brings its ai coding agent devin iphone ipad",
+      "posted_at": "2026-12-22T16:57:04Z"
     }
   ]
 }

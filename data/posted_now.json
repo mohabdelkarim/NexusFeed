@@ -1,5 +1,23 @@
 [
   {
+    "note": "Cognition releases AI coding agent Devin for iPhone and iPad.",
+    "published_at": "2026-12-22T16:41:50Z",
+    "saved_at": "2026-12-22T16:57:04Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 3.0,
+      "source": 1.5,
+      "total": 9.0
+    },
+    "source": "TechCrunch",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "tier": "A",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+    "url_hash": "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf"
+  },
+  {
     "note": "",
     "published_at": "2026-12-17T22:51:03Z",
     "saved_at": "2026-12-18T21:48:02Z",

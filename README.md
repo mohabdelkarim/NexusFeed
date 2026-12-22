@@ -11,6 +11,7 @@
 <!-- POST_NOW_START -->
 ## Latest
 
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad)<br><sub>TechCrunch, 22 Dec 2026</sub>
 - [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)<br><sub>Hugging Face, 17 Dec 2026</sub>
 - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt)<br><sub>TechCrunch, 18 Dec 2026</sub>
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)<br><sub>Hugging Face, 17 Dec 2026</sub>
@@ -18,7 +19,6 @@
 - [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)<br><sub>The Verge, 16 Dec 2026</sub>
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)<br><sub>Google AI, 09 Dec 2026</sub>
 - [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)<br><sub>The Verge, 08 Dec 2026</sub>
-- [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model)<br><sub>MarkTechPost, 04 Dec 2026</sub>
 
 [All stories and why they cleared](https://mohabdelkarim.github.io/NexusFeed/)
 <!-- POST_NOW_END -->
