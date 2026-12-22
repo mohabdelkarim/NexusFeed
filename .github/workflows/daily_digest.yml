@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          # With a PUSH_TOKEN secret, pushes are made by its owner instead of github-actions[bot].
+          token: ${{ secrets.PUSH_TOKEN || github.token }}
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

@@ -79,6 +79,8 @@ def fetch_feed(feed: Feed, config: Config, now: datetime) -> list[Article]:
             return parse_feed(download(url), feed, config, now)
         except requests.RequestException as exc:
             logging.warning("Feed fetch failed for %s via %s: %s", feed.name, url, exc)
+        except Exception:  # one malformed feed must not stop the run
+            logging.exception("Could not read the feed for %s via %s", feed.name, url)
     return []
 
 
