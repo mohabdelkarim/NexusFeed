@@ -1,31 +1,6 @@
 {
   "recent_titles": [
     {
-      "cleaned_title": "introducing gpt\u20116.3 astra",
-      "sent_at": "2026-12-12T09:11:28Z",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "cleaned_title": "google\u2019s synthid detector checking c2pa metadata now",
-      "sent_at": "2026-12-12T09:11:28Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-    },
-    {
-      "cleaned_title": "thinking machines releases inkling 2 mini base, 26.4b open base model",
-      "sent_at": "2026-12-12T09:11:28Z",
-      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base"
-    },
-    {
-      "cleaned_title": "zoox co-founder\u2019s newest project shape\u2011shifting delivery robot",
-      "sent_at": "2026-12-12T09:11:28Z",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
-    },
-    {
-      "cleaned_title": "spacex building 64\u2011foot wall around its data center. will it stop complaints?",
-      "sent_at": "2026-12-12T09:11:28Z",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
-    },
-    {
       "cleaned_title": "nvidia kumo-labs tabular language prediction model brings tabular in-context learning llms",
       "sent_at": "2026-12-16T08:22:35Z",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
@@ -74,6 +49,31 @@
       "cleaned_title": "redis confirms github breach: hijacked accounts hit signing key",
       "sent_at": "2026-12-18T21:38:06Z",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+    },
+    {
+      "cleaned_title": "cognition brings its ai coding agent devin iphone ipad",
+      "sent_at": "2026-12-22T16:57:53Z",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+    },
+    {
+      "cleaned_title": "what if your data analytics agent can learn between requests",
+      "sent_at": "2026-12-22T16:57:53Z",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"
+    },
+    {
+      "cleaned_title": "bringing real time security oversight ai agents",
+      "sent_at": "2026-12-22T16:57:53Z",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    },
+    {
+      "cleaned_title": "ai science 5 existential questions answered",
+      "sent_at": "2026-12-22T16:57:53Z",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered"
+    },
+    {
+      "cleaned_title": "google admits ai search is making far fewer people visit websites",
+      "sent_at": "2026-12-22T16:57:53Z",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
     }
   ],
   "url_hashes": [
@@ -348,6 +348,11 @@
     "fa60cc525b0186adad5bcebe6f22f63f6789dd204eb478360fd5e6603dba0e4a",
     "e5289e3843955dea23896663feed5a90619cdd0a0c825f641ddd02775eb82dc2",
     "6dbaaf2820c5bc2b81d7cc280a6d299b382d4b08d5134058855d29751701932e",
-    "8d76e4de44fb72688dc7fff65744bc0f6b7d1e5366f9009c8d7ef65687871e7a"
+    "8d76e4de44fb72688dc7fff65744bc0f6b7d1e5366f9009c8d7ef65687871e7a",
+    "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf",
+    "a4b0cfc676150df2c71d5ff23861e0d78d173cdff1247201b1fc415d5aadc5a4",
+    "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
+    "4caad70aeebeb5e081c026cc0ed2278e693e004072284ccc57c04bb2d7010dc9",
+    "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507"
   ]
 }
