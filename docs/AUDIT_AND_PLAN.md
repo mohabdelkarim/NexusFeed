@@ -1,6 +1,6 @@
 # NexusFeed: audit and plan
 
-Audit date: 2026-12-22, at commit `f9e9611`. Status: **plan proposed, not implemented.**
+Audit date: 2026-12-22, at commit `f9e9611`. Status: **implemented on 2026-12-22.** The findings below describe the code before that change.
 
 ## Verdict
 
