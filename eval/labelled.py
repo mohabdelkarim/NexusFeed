@@ -1,0 +1,28 @@
+"""(title, on_topic) pairs: past publications and feed headlines, labelled by hand."""
+
+CASES = [
+    ("The Fairphone 6 Plus is modular, repairable, and $100 off right now", False),
+    ("The absolute best Black Friday deals we’ve found (so far)", False),
+    ("Why does Apple keep banning Telegram, but never X?", False),
+    ("Amazon is now knocking more than 80 percent off select streaming services", False),
+    ("Hyrule comes to life in the first Legend of Zelda movie trailer", False),
+    ("FTC sues Roblox for allegedly misleading parents about child safety", False),
+    ("Vibe coders take on Strava's $80 “Year in Sport” paywall", True),
+    ("Bosch launches official heat pump APIs for local and remote access", True),
+    ("Are we in the middle of the next crypto war?", False),
+    ("Robots build solar farms as US solar power growth faces labor shortage", True),
+    ("OpenAI adds live video chat to ChatGPT", True),
+    ("Adding segmentation and text-free pointing to vLLM for Molmo 3", True),
+    ("Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents", True),
+    ("JetBrains Open-Sources KotlinLLM: Smart Macros That Generate Kotlin Source Code at Runtime", True),
+    ("Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response", True),
+    ("Cognition brings its AI coding agent Devin to iPhone and iPad", True),
+    ("Anthropic blocks Claude from cybersecurity research that could crack encryption", True),
+    ("Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon", True),
+    ("Linux Foundation Launches Akrites to Protect Critical Open Source Software from AI-Powered Threats", True),
+    ("Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters", True),
+    ("Congress Just Took the AI Chip War Against China Into Its Own Hands", True),
+    ("Opening an OpenAI Office in Canada", True),
+    ("Spotify expands its AI push with a ChatGPT-like music assistant", True),
+    ("Apple is hiring engineers to build its own AI agent", True),
+]

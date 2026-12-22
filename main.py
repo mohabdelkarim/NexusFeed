@@ -1,5 +1,4 @@
-from news_bot import main
-
+from nexusfeed.curator import main
 
 if __name__ == "__main__":
     raise SystemExit(main())
