@@ -1,0 +1,52 @@
+{
+  "name": "NexusFeed",
+  "tagline": "The few AI and software stories worth a developer's time",
+  "audience": "software engineers and AI developers",
+  "topic": "artificial intelligence and software engineering",
+  "site_url": "https://mohabdelkarim.github.io/NexusFeed/",
+  "repo_url": "https://github.com/mohabdelkarim/NexusFeed",
+  "rules": {
+    "clear_score": 8.5,
+    "min_relevance": 2,
+    "max_posts_per_day": 3,
+    "min_hours_between_posts": 3,
+    "max_article_age_hours": 48,
+    "max_hold_hours": 24,
+    "max_candidates": 14
+  },
+  "source_points": { "S": 2.0, "A": 1.5, "B": 1.0, "C": 0.5 },
+  "keywords": [
+    "agent", "agentic", "ai", "anthropic", "api", "artificial intelligence", "benchmark", "chatbot",
+    "chatgpt", "claude", "compiler", "copilot", "deepmind", "developer", "embedding", "framework",
+    "gemini", "generative", "github", "gpt", "gpu", "ide", "inference", "llm", "machine learning",
+    "mcp", "model", "multimodal", "neural", "open source", "open-source", "openai", "programming",
+    "runtime", "sdk", "software", "transformer", "vscode"
+  ],
+  "red_flags": [
+    "top 5", "top 7", "top 10", "top 15", "top 20", "best tools", "best ai tools", "best practices",
+    "tutorial", "weekly recap", "weekly roundup", "week in review", "year in review", "roundup",
+    "ultimate guide", "beginners guide", "beginner's guide", "getting started", "step by step",
+    "step-by-step", "cheat sheet", "everything you need to know", "last week", "last month",
+    "looking back", "retrospective", "history of", "sponsored", "black friday", "cyber monday",
+    "best deals", "deals we", "% off"
+  ],
+  "title_start_red_flags": ["what is", "how to", "guide to"],
+  "feeds": [
+    { "name": "OpenAI", "tier": "S", "urls": ["https://openai.com/news/rss.xml"] },
+    { "name": "Anthropic", "tier": "S", "urls": ["https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"] },
+    { "name": "Google AI", "tier": "S", "urls": ["https://blog.google/innovation-and-ai/technology/ai/rss/", "https://blog.google/technology/ai/rss/"] },
+    { "name": "Google DeepMind", "tier": "S", "urls": ["https://deepmind.google/blog/rss.xml"] },
+    { "name": "Hugging Face", "tier": "S", "urls": ["https://huggingface.co/blog/feed.xml"] },
+    { "name": "GitHub", "tier": "S", "urls": ["https://github.blog/ai-and-ml/feed/"] },
+    { "name": "TechCrunch", "tier": "A", "urls": ["https://techcrunch.com/category/artificial-intelligence/feed/"] },
+    { "name": "The Verge", "tier": "A", "urls": ["https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"] },
+    { "name": "Ars Technica", "tier": "A", "urls": ["https://arstechnica.com/ai/feed/"] },
+    { "name": "MarkTechPost", "tier": "A", "urls": ["https://www.marktechpost.com/feed/", "https://feeds.feedburner.com/MarkTechPost"] },
+    { "name": "Wired", "tier": "A", "urls": ["https://www.wired.com/feed/tag/ai/latest/rss"] },
+    { "name": "MIT Technology Review", "tier": "A", "urls": ["https://www.technologyreview.com/topic/artificial-intelligence/feed"] },
+    { "name": "MIT News", "tier": "B", "urls": ["https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml"] },
+    { "name": "InfoQ", "tier": "B", "urls": ["https://feed.infoq.com/ai-ml-data-eng/"] },
+    { "name": "arXiv cs.AI", "tier": "C", "urls": ["https://rss.arxiv.org/rss/cs.AI"], "max_articles": 2 },
+    { "name": "Hacker News", "tier": "C", "urls": ["https://news.ycombinator.com/rss"], "filter": true, "max_articles": 4 }
+  ]
+}
