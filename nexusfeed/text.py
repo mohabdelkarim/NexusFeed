@@ -26,8 +26,9 @@ def parse_time(value: object) -> datetime | None:
 
 
 def clean(value: object) -> str:
-    """Collapse whitespace and drop control characters."""
+    """Collapse whitespace and drop characters that cannot be written to HTML, XML or UTF-8."""
     text = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", str(value or ""))
+    text = re.sub("[\ud800-\udfff\ufffe\uffff]", "", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -70,6 +71,7 @@ def is_safe_url(url: str) -> bool:
     try:
         parsed = urlparse(url.strip())
         host = (parsed.hostname or "").lower()
+        _ = parsed.port  # raises for an impossible port
     except ValueError:
         return False
     if parsed.scheme not in {"http", "https"} or "." not in host or host.endswith((".local", ".localhost")):
