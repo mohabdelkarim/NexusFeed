@@ -57,7 +57,7 @@ No server and no database: GitHub Actions runs it, and the repository stores the
 4. Under Settings, Pages, set the source to GitHub Actions.
 5. Enable the workflows in the Actions tab.
 
-Optional: by default `github-actions[bot]` pushes the data commits. To push as yourself, add a `PUSH_TOKEN` secret holding a fine-grained token for this repository only, with Contents read and write.
+Optional: by default `github-actions[bot]` pushes the data commits. To push as yourself, add a `PUSH_TOKEN` secret holding a fine-grained token for this repository only, with Contents and Issues read and write. With it, a failing workflow also opens an issue.
 
 Then delete the files in `data/` to start with an empty archive.
 

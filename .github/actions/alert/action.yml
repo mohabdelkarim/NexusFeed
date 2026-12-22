@@ -1,8 +1,9 @@
 name: Alert
-description: Open or update a GitHub issue (and Slack, if configured) when a workflow fails
+description: On failure, open or update an issue as the token's owner (and post to Slack, if configured)
 inputs:
   token:
-    required: true
+    description: The maintainer's PUSH_TOKEN. Without it no issue is opened, so nothing appears as a bot.
+    required: false
   slack-webhook:
     required: false
 runs:
@@ -15,8 +16,11 @@ runs:
         RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       run: |
         title="Workflow failing: $GITHUB_WORKFLOW"
-        number=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
-        if [ -n "$number" ]; then
+        number=""
+        [ -n "$GH_TOKEN" ] && number=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+        if [ -z "$GH_TOKEN" ]; then
+          echo "No PUSH_TOKEN: relying on the failure email from GitHub."
+        elif [ -n "$number" ]; then
           gh issue comment "$number" --body "Failed again: $RUN_URL"
         else
           gh issue create --title "$title" --label bug --body "See $RUN_URL. Close this issue once it is fixed."

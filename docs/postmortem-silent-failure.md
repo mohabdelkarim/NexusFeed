@@ -15,7 +15,7 @@ A failed run and a quiet news day produced the same result.
 
 - 12 November: more room for output, fewer candidates, and a non-zero exit when scoring fails.
 - December: `score()` returns results or raises, never an empty success. A health check fails when
-  nothing has been published for 5 days, and any failed workflow opens a GitHub issue.
+  nothing has been published for 5 days, and any failed workflow is reported.
 
 ## What to take from it
 

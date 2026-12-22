@@ -12,7 +12,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
 
 jobs:
   check_feeds:
@@ -34,5 +33,5 @@ jobs:
       - if: failure()
         uses: ./.github/actions/alert
         with:
-          token: ${{ github.token }}
+          token: ${{ secrets.PUSH_TOKEN }}
           slack-webhook: ${{ secrets.SLACK_WEBHOOK_ALERTS }}
