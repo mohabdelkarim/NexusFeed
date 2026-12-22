@@ -3,14 +3,12 @@ name: NexusFeed Curator
 on:
   workflow_dispatch:
   schedule:
-    # Mon off. No weekend runs.
-    - cron: "0 10,14,18 * * 2"          # Tue: 3 slots
-    - cron: "0 8,10,12,14,16,18 * * 3"   # Wed: 6 slots
-    - cron: "0 7,9,11,13,15,17,19,21 * * 4"  # Thu: 8 slots
-    - cron: "0 10,14,18 * * 5"          # Fri: 3 slots
+    # Every day. Off the hour, because GitHub drops many jobs scheduled at minute 0.
+    - cron: "17 5,11,16,21 * * *"
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: nexusfeed_state
@@ -19,75 +17,37 @@ concurrency:
 jobs:
   run_bot:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          persist-credentials: true
-          fetch-depth: 0
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -v
-
-      - name: Run news curator
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Run curator
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python main.py
-
-      - name: Commit state files
-        if: success()
-        run: |
-          git config user.name "MOHAbdelkarim"
-          git config user.email "mohaabdelkarim2@gmail.com"
-          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
-          git add daily_state.json posted_articles.json posted_now.json README.md
-          git diff --staged --quiet || git commit -m "chore(state): update bot state [skip ci]"
-          git push
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Slack notify only on new clear
-        if: success()
-        env:
-          SLACK_WEBHOOK_AI_PIPELINES: ${{ secrets.SLACK_WEBHOOK_AI_PIPELINES }}
-        run: |
-          if [ -z "$SLACK_WEBHOOK_AI_PIPELINES" ]; then exit 0; fi
-          if [ ! -f run_result.json ]; then exit 0; fi
-          POSTED=$(python -c "import json; print(json.load(open('run_result.json',encoding='utf-8')).get('posted', False))")
-          if [ "$POSTED" != "True" ]; then
-            echo "No new clear this run; skipping Slack."
-            exit 0
-          fi
-          TITLE=$(python -c "import json; d=json.load(open('run_result.json',encoding='utf-8')); print(str(d.get('title') or 'NexusFeed clear')[:120])")
-          URL=$(python -c "import json; d=json.load(open('run_result.json',encoding='utf-8')); print(str(d.get('url') or ''))")
-          SCORE=$(python -c "import json; d=json.load(open('run_result.json',encoding='utf-8')); print(d.get('score',''))")
-          python slack_notify.py --digest \
-            --title "NexusFeed clear" \
-            --text "*${TITLE}*\nscore ${SCORE}\n${URL}" \
-            --webhook-env SLACK_WEBHOOK_AI_PIPELINES
-
-      - name: Notify Slack on failure
-        if: failure()
-        uses: slackapi/slack-github-action@v4.0.0
+      - uses: ./.github/actions/commit
         with:
-          webhook: ${{ secrets.SLACK_WEBHOOK_ALERTS }}
-          webhook-type: incoming-webhook
-          payload: |
-            text: "CI failed: ${{ github.repository }} / ${{ github.workflow }}"
-            blocks:
-              - type: section
-                text:
-                  type: mrkdwn
-                  text: "*${{ github.repository }}* / `${{ github.workflow }}` failed\n<${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}|View run>"
+          message: "chore(state): update bot state [skip ci]"
+          paths: data README.md
+      - name: Announce a new story on Slack
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_AI_PIPELINES }}
+        run: |
+          python - <<'PY'
+          import json
+          from slack_notify import slack_post
+          result = json.load(open("run_result.json", encoding="utf-8"))
+          if result["posted"]:
+              slack_post(f"{result['title']}\nScore {result['score']}\n{result['url']}")
+          PY
+
+      - if: failure()
+        uses: ./.github/actions/alert
+        with:
+          token: ${{ github.token }}
+          slack-webhook: ${{ secrets.SLACK_WEBHOOK_ALERTS }}
