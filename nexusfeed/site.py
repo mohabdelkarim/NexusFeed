@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import shutil
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
@@ -12,10 +13,12 @@ from pathlib import Path
 
 from .config import ROOT, Config, load_config
 from .store import Store
-from .text import clean, is_safe_url, parse_time
+from .text import clean, is_safe_url, parse_time, truncate
 
 PAGE_LIMIT, FEED_LIMIT = 100, 30
 PARTS = ("novelty", "impact", "freshness", "source")
+ATOM = "http://www.w3.org/2005/Atom"
+ET.register_namespace("atom", ATOM)
 
 
 def esc(value: object) -> str:
@@ -32,7 +35,12 @@ def score_parts(item: dict) -> dict[str, float]:
 
 
 def note(item: dict) -> str:
-    return str(item.get("note") or item.get("summary") or "")
+    """The model's one-line note, or a short excerpt of the feed summary for older stories."""
+    if item.get("note"):
+        return clean(item["note"])
+    text = clean(html.unescape(str(item.get("summary") or "")))
+    text = re.split(r"The post .{0,200}appeared first on|\[(?:…|\.\.\.)\]", text)[0].strip()
+    return truncate(text, 160)
 
 
 def meter(item: dict, config: Config) -> str:
@@ -94,6 +102,7 @@ def rss(items: list[dict], config: Config) -> bytes:
     channel = ET.SubElement(root, "channel")
     for tag, value in (("title", config.name), ("link", config.site_url), ("description", config.tagline)):
         ET.SubElement(channel, tag).text = value
+    ET.SubElement(channel, f"{{{ATOM}}}link", href=config.site_url + "feed.xml", rel="self", type="application/rss+xml")
     for item in items[:FEED_LIMIT]:
         entry = ET.SubElement(channel, "item")
         ET.SubElement(entry, "title").text = clean(html.unescape(str(item.get("title", ""))))

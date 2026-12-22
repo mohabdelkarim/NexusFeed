@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -14,7 +15,7 @@ import requests
 from nexusfeed import curator, digest, feeds, health, readme, scoring, site
 from nexusfeed.config import ROOT, load_config
 from nexusfeed.store import Store
-from nexusfeed.text import canonical_url, has_term, is_safe_url, isoformat, url_hash
+from nexusfeed.text import canonical_url, clean, has_term, is_safe_url, isoformat, url_hash
 
 CONFIG = load_config()
 NOW = datetime(2026, 12, 22, 12, 0, tzinfo=UTC)
@@ -33,6 +34,31 @@ def reply(status=200, stories=None, headers=None):
 
 def verdict(index, relevance=3, novelty=3.0, impact=3.0, note="A thing happened."):
     return {"id": index, "relevance": relevance, "novelty": novelty, "impact": impact, "note": note}
+
+
+def setUpModule():
+    logging.disable(logging.CRITICAL)  # expected warnings would drown the test report
+
+
+def tearDownModule():
+    logging.disable(logging.NOTSET)
+
+
+class RobustnessTests(unittest.TestCase):
+    def test_unwritable_characters_are_removed(self):
+        self.assertEqual(clean("bad\ud800 \ufffe text"), "bad text")
+
+    def test_impossible_port_is_not_a_link(self):
+        self.assertFalse(is_safe_url("http://example.com:99999999/x"))
+
+    def test_one_broken_feed_does_not_stop_the_run(self):
+        with mock.patch.object(feeds, "download", return_value=b""):
+            with mock.patch.object(feeds, "parse_feed", side_effect=ValueError("broken")):
+                self.assertEqual(feeds.fetch_feed(CONFIG.feeds[0], CONFIG, NOW), [])
+
+    def test_old_feed_excerpts_are_shortened(self):
+        self.assertEqual(site.note({"summary": "Short fact. The post X appeared first on Y."}), "Short fact.")
+        self.assertLessEqual(len(site.note({"summary": "word " * 100})), 160)
 
 
 class TextTests(unittest.TestCase):

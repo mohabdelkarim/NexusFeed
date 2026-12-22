@@ -56,7 +56,10 @@ No server and no database: GitHub Actions runs it, and the repository stores the
 3. Add a `GROQ_API_KEY` secret under Settings, Secrets and variables, Actions.
 4. Under Settings, Pages, set the source to GitHub Actions.
 5. Enable the workflows in the Actions tab.
-6. Delete the files in `data/` to start with an empty archive.
+
+Optional: by default `github-actions[bot]` pushes the data commits. To push as yourself, add a `PUSH_TOKEN` secret holding a fine-grained token for this repository only, with Contents read and write.
+
+Then delete the files in `data/` to start with an empty archive.
 
 ### Run locally
 
