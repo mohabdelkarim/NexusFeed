@@ -1,126 +1,87 @@
-<pre align="center">
-∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿
-                                             
-              N E X U S F E E D              
-         shortwave for software + ai         
-                                             
-     tune → weigh → gate → stamp → wire      
-                                             
-∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿
-</pre>
+# NexusFeed
 
-<p align="center">
-  <sub>RSS noise in &nbsp;·&nbsp; scored clearance out &nbsp;·&nbsp; zero servers</sub>
-</p>
+**The few AI and software stories worth a developer's time.** 16 sources are read several times a day, every story is scored, and only those at 8.5 out of 10 or above are published.
 
-<p align="center">
-  <a href="https://github.com/mohabdelkarim/NexusFeed/actions/workflows/news_bot.yml"><img src="https://github.com/mohabdelkarim/NexusFeed/actions/workflows/news_bot.yml/badge.svg" alt="curator status"></a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/clearance-8.5%2B-1a1a1a?labelColor=0b0b0b" alt="clearance">
-  &nbsp;
-  <img src="https://img.shields.io/badge/runtime-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="actions">
-  &nbsp;
-  <img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="license">
-</p>
+[**Read the site**](https://mohabdelkarim.github.io/NexusFeed/) · [RSS](https://mohabdelkarim.github.io/NexusFeed/feed.xml) · [JSON feed](https://mohabdelkarim.github.io/NexusFeed/feed.json)
 
-<br>
-
-<p align="center"><b>This repository is the product.</b> A curator listens to fifteen feeds, asks Groq for a hard score, kills duplicates, and stamps only the clears onto this page.</p>
+[![CI](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/ci.yml/badge.svg)](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/ci.yml)
+[![Curator](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/news_bot.yml/badge.svg)](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/news_bot.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 <!-- POST_NOW_START -->
-<a id="cleared"></a>
-## Cleared
+## Latest
 
-<p align="center"><sub>Live clears · refreshed by GitHub Actions</sub></p>
+- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)<br><sub>Hugging Face, 17 Dec 2026</sub>
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt)<br><sub>TechCrunch, 18 Dec 2026</sub>
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)<br><sub>Hugging Face, 17 Dec 2026</sub>
+- [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)<br><sub>The Verge, 17 Dec 2026</sub>
+- [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)<br><sub>The Verge, 16 Dec 2026</sub>
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)<br><sub>Google AI, 09 Dec 2026</sub>
+- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)<br><sub>The Verge, 08 Dec 2026</sub>
+- [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model)<br><sub>MarkTechPost, 04 Dec 2026</sub>
 
-> [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)  
-> HuggingFace · Dec 17
-
-> [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt)  
-> TechCrunch · Dec 18
-
-> [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)  
-> HuggingFace · Dec 17
-
-> [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)  
-> The Verge · Dec 17
-
-> [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)  
-> The Verge · Dec 16
-
-> [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)  
-> Google AI · Dec 09
-
-> [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)  
-> The Verge · Dec 08
-
-> [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model)  
-> MarkTechPost · Dec 04
-
-<p align="center"><sub>8 clears · full state in <code>posted_now.json</code></sub></p>
-
+[All stories and why they cleared](https://mohabdelkarim.github.io/NexusFeed/)
 <!-- POST_NOW_END -->
 
-## Signal path
+## How a story gets published
 
 ```mermaid
 flowchart LR
-  A[15 RSS feeds] --> B[Parallel fetch]
-  B --> C[Groq JSON score]
-  C --> D{Clearance 8.5+}
-  D -->|yes| E[posted_now + README]
-  D -->|hold| F[pending queue]
-  D -->|no| G[drop]
+  A[16 feeds] --> B[Drop listicles and repeats]
+  B --> C[Model: relevance, novelty, impact]
+  C --> D[Code: freshness, source, total]
+  D --> E{On topic and 8.5+}
+  E -->|yes| F[Site, RSS, README]
+  E -->|no| G[Dropped]
 ```
 
-Novelty · Impact · Freshness · Source authority. Local red flags override the model when a story smells like a listicle. Canonical URL hashing keeps the same piece from returning in a new outfit.
+| Part | Points | Decided by |
+|---|---|---|
+| Novelty | 0 to 3 | model |
+| Impact | 0 to 3 | model |
+| Freshness | 0 to 2 | code, from the publish time |
+| Source | 0.5 to 2 | code, from the source tier |
+| Relevance (gate, not added) | at least 2 of 3 | model |
 
-## Bring the desk online
+At most 3 stories a day, at least 3 hours apart. A story that has to wait loses freshness while it waits. Titles, links and sources always come from the feed; the model cannot change them.
+
+The daily top five uses the same scoring without the 8.5 bar.
+
+## Run your own
+
+No server and no database: GitHub Actions runs it, and the repository stores the data.
+
+1. Fork the repository.
+2. Edit [`config/topic.json`](config/topic.json): name, topic, audience, keywords, feeds and rules.
+3. Add a `GROQ_API_KEY` secret under Settings, Secrets and variables, Actions.
+4. Under Settings, Pages, set the source to GitHub Actions.
+5. Enable the workflows in the Actions tab.
+6. Delete the files in `data/` to start with an empty archive.
+
+### Run locally
 
 ```bash
-git clone https://github.com/mohabdelkarim/NexusFeed.git
-cd NexusFeed
 python -m venv .venv
-```
-
-```bash
-# macOS / Linux
-source .venv/bin/activate
-
-# Windows PowerShell
-. .venv/Scripts/Activate.ps1
-```
-
-```bash
+source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-cp .env.example .env
+cp .env.example .env             # then add your GROQ_API_KEY
+python main.py                   # one curator run
+python daily_digest.py           # top five
+python check_feeds.py            # feed and silence check
+python build_site.py             # writes the site to _site/
+python -m unittest discover -s tests
 ```
 
-Drop your `GROQ_API_KEY` into `.env`, then:
+## How well does it choose?
 
-```bash
-python main.py
-```
+A hand-checked set of past and recent headlines lives in [`eval/`](eval). `python eval/run.py` measures the relevance gate against it. Current result: on 24 headlines it agrees on 21, and all 14 stories it let through were on topic (22 December 2026). The labels were drafted with AI assistance and the set is small, so treat this as a regression check, not a benchmark.
 
-Same secret in Actions. The desk opens Tuesday through Friday (UTC cron slots).
+## Project notes
 
-<details>
-<summary><code>// operator notes</code></summary>
+- [Three months of green runs and no output](docs/postmortem-silent-failure.md)
+- [Audit and plan](docs/AUDIT_AND_PLAN.md)
+- [Contributing](CONTRIBUTING.md)
 
-<br>
+## License
 
-**Knobs** in `news_bot.py`: `FEEDS` · `POST_NOW_MIN_SCORE` · `MAX_POSTS_PER_DAY` · `RED_FLAG_PATTERNS`
-
-**Side channels**
-
-```bash
-python daily_digest.py
-python check_feeds.py
-python -m unittest discover -s tests -v
-```
-
-**Band list** · OpenAI · Anthropic · Google AI · Hugging Face · Microsoft AI · TechCrunch · The Verge · Ars Technica · MarkTechPost · Wired AI · MIT News · InfoQ · VentureBeat AI · arXiv cs.AI · Hacker News
-
-**License** · MIT
-
-</details>
+[MIT](LICENSE)

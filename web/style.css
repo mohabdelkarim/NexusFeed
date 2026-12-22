@@ -1,0 +1,50 @@
+:root {
+  --enamel: #e6ece8; --card: #f3f6f4; --ink: #13261f; --soft: #44574f; --line: #b9c6c0;
+  --novelty: #0f6b63; --impact: #b9731a; --freshness: #4a7096; --source: #7d4f78; --gate: #b8322a;
+  --dial: "DIN Alternate", Bahnschrift, "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+  --read: Charter, "Sitka Text", Cambria, "Noto Serif", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --enamel: #0f1c18; --card: #162621; --ink: #e3ece7; --soft: #a3b7ae; --line: #2f463d;
+    --novelty: #4cc4b8; --impact: #e9a23b; --freshness: #82aee0; --source: #c692c0; --gate: #ff6f62;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--enamel); color: var(--ink); font: 1.0625rem/1.55 var(--read); }
+header, .layout, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3, nav, .legend, .meta, .skip { font-family: var(--dial); }
+h1 { font-size: clamp(2.75rem, 9vw, 5rem); line-height: 1; margin: 2.5rem 0 .75rem; letter-spacing: -.01em; }
+header > p { max-width: 36rem; font-size: 1.25rem; margin: 0 0 1rem; }
+a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--novelty); }
+a:focus-visible { outline: 3px solid var(--novelty); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+nav a { padding: .4rem 0; }
+.legend { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; padding: 1rem 0; margin: 1rem 0 0;
+  border-block: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+.legend i { display: inline-block; width: .8rem; height: .8rem; margin-right: .4rem; }
+.novelty { background: var(--novelty); } .impact { background: var(--impact); }
+.freshness { background: var(--freshness); } .source { background: var(--source); }
+.legend .gate { background: var(--gate); width: 3px; }
+.layout { display: grid; gap: 2.5rem; margin-top: 1.5rem; }
+@media (min-width: 60rem) { .layout { grid-template-columns: minmax(0, 1fr) 19rem; } }
+h2 { font-size: 1.1rem; color: var(--soft); margin: 2rem 0 .75rem; }
+section:first-child h2, aside h2 { margin-top: 0; }
+article { padding: 1.1rem 0 1.25rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+h3 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 .4rem; }
+article p { margin: 0 0 .7rem; max-width: 38rem; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; color: var(--soft); font-size: .95rem; }
+.score { display: inline-flex; align-items: center; gap: .5rem; }
+.meter { position: relative; display: flex; width: min(16rem, 48vw); height: .7rem; background: var(--line); }
+.meter i { display: block; height: 100%; }
+.meter b { position: absolute; top: -.3rem; bottom: -.3rem; width: 3px; margin-left: -1px; background: var(--gate); }
+.total { color: var(--ink); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+aside { background: var(--card); padding: 1.25rem; align-self: start; overflow-wrap: anywhere; }
+aside ol { padding-left: 1.2rem; margin: 0; }
+aside li { margin-bottom: 1rem; }
+aside p { margin: .25rem 0 0; color: var(--soft); font-size: .95rem; }
+aside p span { display: block; font-family: var(--dial); }
+footer { color: var(--soft); border-top: 1px solid var(--line); margin-top: 3rem; padding-block: 1rem 2.5rem; }

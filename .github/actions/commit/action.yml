@@ -1,0 +1,25 @@
+name: Commit data
+description: Commit generated files as the maintainer and push, rebasing if main moved
+inputs:
+  message:
+    required: true
+  paths:
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        MESSAGE: ${{ inputs.message }}
+        PATHS: ${{ inputs.paths }}
+      run: |
+        git config user.name "MOHAbdelkarim"
+        git config user.email "mohaabdelkarim2@gmail.com"
+        git add -- $PATHS
+        if git diff --staged --quiet; then exit 0; fi
+        git commit -m "$MESSAGE"
+        for attempt in 1 2 3; do
+          git pull --rebase && git push && exit 0
+          sleep $((attempt * 5))
+        done
+        exit 1

@@ -1,4 +1,5 @@
 """Slack incoming webhook notifier for GitHub Actions and bots."""
+
 from __future__ import annotations
 
 import argparse
