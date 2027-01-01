@@ -48,8 +48,10 @@ Score EVERY story:
 - novelty (0-3): 3 new release or capability, 2.5 research result, 2 industry move, 1.5 update,
   0.5 opinion, 0 recap or promotion.
 - impact (0-3): 3 affects nearly everyone, 2.5 affects most developers, 1.5 a niche, 0.5 one company.
-- note: one sentence, at most 22 words, saying what happened. Use only facts stated in that story's
-  title and summary. Never add names, numbers or causes that are not there.
+- note: one complete sentence, at most 22 words, saying what happened in plain words, as you would tell
+  a colleague. Use only facts stated in that story's title and summary. Never add names, numbers or causes
+  that are not there. No hype words (boosts, reshapes, groundbreaking, powerful). If the title and summary
+  do not say what happened, return an empty note.
 
 Reply with JSON only:
 {{"stories": [{{"id": 0, "relevance": 0, "novelty": 0.0, "impact": 0.0, "note": ""}}]}}"""

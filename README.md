@@ -68,9 +68,7 @@ No server and no database: GitHub Actions runs it, and the repository stores the
 2. Edit [`config/topic.json`](config/topic.json): name, topic, audience, keywords, feeds and rules.
 3. Add a `GROQ_API_KEY` secret under Settings, Secrets and variables, Actions.
 4. Under Settings, Pages, set the source to GitHub Actions.
-5. Enable the workflows in the Actions tab.
-
-The scheduled workflows use the verified publishing identity described below.
+5. Enable the workflows in the Actions tab, then follow [Scheduled runs](#scheduled-runs). Without that step a fork skips them.
 
 Then delete the files in `data/` to start with an empty archive.
 
@@ -102,8 +100,8 @@ A hand-checked set of past and recent headlines lives in [`eval/`](eval). `pytho
 
 [MIT](LICENSE)
 
-## Scheduled publishing
+## Scheduled runs
 
-Scheduled Git writes require the repository secret `PUSH_TOKEN`. The workflow checks the account, primary verified email, remote and branch before publishing through the GitHub CLI. A missing or mismatched credential stops publication. Checkout credentials are never reused for pushes.
+The scheduled workflows run only in this repository. They commit under my account with a `PUSH_TOKEN` secret, and nothing is pushed if the token is missing or belongs to someone else.
 
-For a fork, review the repository and owner checks in the workflow and `.github/owner-git.sh` before enabling scheduled writes. Use a token limited to the intended repository with Contents read/write and Email addresses read. Grant issue or pull request permissions only if you use those features.
+To use them in a fork, put your own repository, login and name in the `if:` lines of the workflows and in `.github/owner-git.sh`, and your login in `.github/actions/alert/action.yml`. Then add a `PUSH_TOKEN` that can write to the repository and read your email addresses.

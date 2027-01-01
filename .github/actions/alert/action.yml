@@ -19,7 +19,7 @@ runs:
           login=$(gh api user --jq .login)
           [[ "$login" == mohabdelkarim ]] || exit 1
         fi
-        title="Workflow failing: $GITHUB_WORKFLOW"
+        title="$GITHUB_WORKFLOW is failing"
         number=""
         [ -n "$GH_TOKEN" ] && number=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
         if [ -z "$GH_TOKEN" ]; then
@@ -27,6 +27,6 @@ runs:
         elif [ -n "$number" ]; then
           gh issue comment "$number" --body "Failed again: $RUN_URL"
         else
-          gh issue create --title "$title" --label bug --body "See $RUN_URL. Close this issue once it is fixed."
+          gh issue create --title "$title" --label bug --body "The last run failed: $RUN_URL"
         fi
         python slack_notify.py --text "CI failed: $GITHUB_WORKFLOW $RUN_URL" || true

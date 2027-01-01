@@ -40,7 +40,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
         with:
-          message: "chore(state): update feed state [skip ci]"
+          message: "Update the news feed [skip ci]"
           paths: data README.md
       - name: Announce a new story on Slack
         env:
