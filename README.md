@@ -11,6 +11,7 @@
 <!-- POST_NOW_START -->
 ## Latest
 
+- [Physical AI’s big year came with warning signs of a possible slowdown](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing)<br><sub>Ars Technica, 01 Jan 2027</sub>
 - [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad)<br><sub>TechCrunch, 22 Dec 2026</sub>
 - [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)<br><sub>Hugging Face, 17 Dec 2026</sub>
 - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt)<br><sub>TechCrunch, 18 Dec 2026</sub>
@@ -18,7 +19,6 @@
 - [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)<br><sub>The Verge, 17 Dec 2026</sub>
 - [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)<br><sub>The Verge, 16 Dec 2026</sub>
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)<br><sub>Google AI, 09 Dec 2026</sub>
-- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)<br><sub>The Verge, 08 Dec 2026</sub>
 
 [All stories and why they cleared](https://mohabdelkarim.github.io/NexusFeed/)
 <!-- POST_NOW_END -->

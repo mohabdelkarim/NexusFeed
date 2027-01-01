@@ -1,5 +1,23 @@
 [
   {
+    "note": "Physical AI trends reshape work, war, robotics supply chains",
+    "published_at": "2027-01-01T12:00:59Z",
+    "saved_at": "2027-01-01T12:49:51Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "Ars Technica",
+    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+    "tier": "A",
+    "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+    "url_hash": "2e1d2af3602328b6442017c45a51d529ba8caeb52a8905279452c0879447d1b3"
+  },
+  {
     "note": "Cognition releases AI coding agent Devin for iPhone and iPad.",
     "published_at": "2026-12-22T16:41:50Z",
     "saved_at": "2026-12-22T16:57:04Z",
