@@ -15,7 +15,7 @@ from .feeds import TIER_ORDER, Article
 from .text import clean, truncate
 
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "openai/gpt-oss-20b"
+GROQ_MODEL = "openai/gpt-oss-120b"
 ATTEMPTS = 5
 
 
