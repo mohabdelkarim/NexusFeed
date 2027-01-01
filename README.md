@@ -57,7 +57,7 @@ No server and no database: GitHub Actions runs it, and the repository stores the
 4. Under Settings, Pages, set the source to GitHub Actions.
 5. Enable the workflows in the Actions tab.
 
-Optional: by default `github-actions[bot]` pushes the data commits. To push as yourself, add a `PUSH_TOKEN` secret holding a fine-grained token for this repository only, with Contents and Issues read and write. With it, a failing workflow also opens an issue.
+The scheduled workflows use the verified publishing identity described below.
 
 Then delete the files in `data/` to start with an empty archive.
 
@@ -88,3 +88,9 @@ A hand-checked set of past and recent headlines lives in [`eval/`](eval). `pytho
 ## License
 
 [MIT](LICENSE)
+
+## Scheduled publishing
+
+Scheduled Git writes require the repository secret `PUSH_TOKEN`. The workflow checks the account, primary verified email, remote and branch before publishing through the GitHub CLI. A missing or mismatched credential stops publication. Checkout credentials are never reused for pushes.
+
+For a fork, review the repository and owner checks in the workflow and `.github/owner-git.sh` before enabling scheduled writes. Use a token limited to the intended repository with Contents read/write and Email addresses read. Grant issue or pull request permissions only if you use those features.

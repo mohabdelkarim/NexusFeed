@@ -7,43 +7,26 @@ on:
     - cron: "17 5,11,16,21 * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: nexusfeed_state
   cancel-in-progress: false
 
 jobs:
-  # Never push as github-actions[bot]: without the owner's token, nothing runs.
-  gate:
-    runs-on: ubuntu-latest
-    permissions: {}
-    outputs:
-      ok: ${{ steps.check.outputs.ok }}
-    steps:
-      - id: check
-        env:
-          TOKEN: ${{ secrets.PUSH_TOKEN }}
-          OWNER: ${{ github.repository_owner }}
-        run: |
-          if [ "$OWNER" = "mohabdelkarim" ] && [ -z "$TOKEN" ]; then
-            echo "::warning::Paused. Add the PUSH_TOKEN secret, so that pushes are not made by github-actions[bot]."
-            echo "ok=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "ok=true" >> "$GITHUB_OUTPUT"
-          fi
-
   run_bot:
-    needs: gate
-    if: needs.gate.outputs.ok == 'true'
+    if: github.repository == 'mohabdelkarim/NexusFeed' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          # With a PUSH_TOKEN secret, pushes are made by its owner instead of github-actions[bot].
-          token: ${{ secrets.PUSH_TOKEN || github.token }}
-      - uses: actions/setup-python@v7
+          persist-credentials: false
+      - name: Verify publishing identity
+        env:
+          GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: bash .github/owner-git.sh
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
           cache: pip
@@ -54,8 +37,10 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python main.py
       - uses: ./.github/actions/commit
+        env:
+          GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
         with:
-          message: "chore(state): update bot state [skip ci]"
+          message: "chore(state): update feed state [skip ci]"
           paths: data README.md
       - name: Announce a new story on Slack
         env:

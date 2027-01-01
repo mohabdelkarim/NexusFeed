@@ -15,6 +15,7 @@ permissions:
 
 jobs:
   check_feeds:
+    if: github.repository == 'mohabdelkarim/NexusFeed' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
