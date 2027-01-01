@@ -29,12 +29,14 @@ def render(items: list[dict], config: Config) -> str:
     shown = [item for item in items if is_safe_url(str(item.get("url", "")))][:LIMIT]
     for item in shown:
         published = parse_time(item.get("published_at"))
-        meta = escape_markdown(item.get("source")) + (f", {published:%d %b %Y}" if published else "")
+        meta = escape_markdown(item.get("source"))
+        if published:
+            meta += f", published {published.day} {published:%b %Y}"
         title = escape_markdown(truncate(html.unescape(str(item.get("title", ""))), 110)) or "Untitled"
         lines.append(f"- [{title}]({markdown_url(item['url'])})<br><sub>{meta}</sub>")
     if not shown:
         lines.append("Nothing has cleared the bar yet.")
-    lines += ["", f"[All stories and why they cleared]({config.site_url})", END]
+    lines += ["", f"[All stories]({config.site_url}archive/)", END]
     return "\n".join(lines)
 
 

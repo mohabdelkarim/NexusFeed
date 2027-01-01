@@ -1,36 +1,17 @@
-"""Fail when too many feeds are dead, or when nothing has been published for days."""
+"""Fail when the pipeline has stopped doing its work, even if every workflow is green."""
 
 from __future__ import annotations
 
-from concurrent.futures import ThreadPoolExecutor
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 
-import feedparser
-import requests
-
-from .config import Feed, load_config
-from .feeds import download, entry_time
+from .config import configure_logging, load_config
+from .feeds import fetch_all
 from .store import Store
 from .text import parse_time
 
 MAX_DEAD_FEEDS = 3
 MAX_SILENT_DAYS = 5
-
-
-def feed_status(feed: Feed, now: datetime) -> str:
-    status = "DEAD"
-    for url in feed.urls:
-        try:
-            entries = feedparser.parse(download(url)).entries
-        except requests.RequestException:
-            continue
-        times = [t for entry in entries if (t := entry_time(entry))]
-        if not times:
-            continue
-        if now - max(times) <= timedelta(days=7):
-            return "OK"
-        status = "STALE"
-    return status
+MAX_HOURS_WITHOUT_A_RUN = 24  # GitHub skips some scheduled runs; gaps of 16 hours are normal
 
 
 def silent_days(archive: list[dict], now: datetime) -> float | None:
@@ -38,18 +19,31 @@ def silent_days(archive: list[dict], now: datetime) -> float | None:
     return (now - max(times)).total_seconds() / 86400 if times else None
 
 
-def main() -> int:
-    config, now = load_config(), datetime.now(UTC)
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        statuses = list(pool.map(lambda feed: feed_status(feed, now), config.feeds))
-    for feed, status in zip(config.feeds, statuses, strict=True):
-        print(f"{status:5}  {feed.name}")
-    failures = []
-    if statuses.count("DEAD") > MAX_DEAD_FEEDS:
-        failures.append(f"{statuses.count('DEAD')} feeds are dead.")
-    days = silent_days(Store().load("posted_now.json", []), now)
+def problems(feed_states: list[str], archive: list[dict], state: dict, now: datetime) -> list[str]:
+    found = []
+    dead, working = feed_states.count("dead"), feed_states.count("ok")
+    if dead > MAX_DEAD_FEEDS:
+        found.append(f"{dead} feeds are dead.")
+    if working * 2 < len(feed_states):
+        found.append(f"Only {working} of {len(feed_states)} feeds have entries from the last week.")
+    if not archive and state.get("stories"):
+        found.append(f"The archive is empty, but the last run saved {state['stories']} stories.")
+    days = silent_days(archive, now)
     if days is not None and days > MAX_SILENT_DAYS:
-        failures.append(f"Nothing has been published for {days:.0f} days.")
-    for failure in failures:
-        print(f"ERROR: {failure}")
-    return 1 if failures else 0
+        found.append(f"Nothing has been published for {days:.0f} days.")
+    checked = parse_time(state.get("checked_at"))  # absent until the first run has finished
+    if checked and (hours := (now - checked).total_seconds() / 3600) > MAX_HOURS_WITHOUT_A_RUN:
+        found.append(f"No curator run has finished for {hours:.0f} hours.")
+    return found
+
+
+def main() -> int:
+    configure_logging()
+    config, store, now = load_config(), Store(), datetime.now(UTC)
+    _, states = fetch_all(config, now)
+    for name, state in states.items():
+        print(f"{state:5}  {name}")
+    found = problems(list(states.values()), store.load("posted_now.json", []), store.load("status.json", {}), now)
+    for problem in found:
+        print(f"ERROR: {problem}")
+    return 1 if found else 0

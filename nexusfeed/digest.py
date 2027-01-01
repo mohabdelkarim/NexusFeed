@@ -5,7 +5,7 @@ from __future__ import annotations
 import logging
 from datetime import UTC, datetime, timedelta
 
-from . import feeds, scoring
+from . import feeds, scoring, status
 from .config import Config, configure_logging, groq_api_key, load_config
 from .store import Store
 from .text import isoformat, parse_time, same_story, title_key, url_hash
@@ -19,21 +19,18 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> bool:
     titles = [e for e in history.get("recent_titles", []) if (t := parse_time(e.get("sent_at"))) and t >= cutoff]
     hashes = list(history.get("url_hashes", []))
 
-    candidates = feeds.pick_candidates(
-        feeds.fetch_all(config, now), config, set(hashes), [e["cleaned_title"] for e in titles]
-    )
-    if not candidates:
-        logging.warning("No digest candidates.")
-        return False
-
+    articles, _ = feeds.fetch_all(config, now)
+    candidates = feeds.pick_candidates(articles, config, set(hashes), [e["cleaned_title"] for e in titles])
+    scored = scoring.score(candidates, config, now, api_key) if candidates else []
     chosen: list[scoring.Scored] = []
-    for story in scoring.rank(scoring.score(candidates, config, now, api_key), config):
+    for story in scoring.rank(scored, config):
         if story.note and not any(same_story(story.article.title_key, c.article.title_key) for c in chosen):
             chosen.append(story)
         if len(chosen) == SIZE:
             break
     if len(chosen) < MINIMUM:
         logging.warning("Only %s suitable stories; skipping today's digest.", len(chosen))
+        status.record_digest(store, now, "too_few_stories")
         return False
 
     stories = [
@@ -57,6 +54,7 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> bool:
             + [{"cleaned_title": title_key(s["title"]), "sent_at": isoformat(now), "url": s["url"]} for s in stories],
         },
     )
+    status.record_digest(store, now, "published")
     logging.info("Digest saved with %s stories.", len(stories))
     return True
 

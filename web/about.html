@@ -1,0 +1,15 @@
+<h1>How it works</h1>
+<p>Several times a day a script reads {{feeds}} sources and looks at stories from the last {{hours}} hours. Lists, tutorials, deals and repeats are dropped. A language model rates the rest, and fixed rules decide what is published.</p>
+<h2>What the score means</h2>
+<p>The score says how much a story matters to people who build software. It does not measure how true or how well written the article is. A story needs {{bar}} points out of 8.</p>
+<ul class="plain">
+<li><strong>Novelty, up to 3.</strong> A release or new capability scores high, an opinion piece low. Rated by the model.</li>
+<li><strong>Impact, up to 3.</strong> How many developers it affects. Rated by the model.</li>
+<li><strong>Source, up to 2.</strong> The company or lab itself scores highest. Set by hand for each source, and listed on the <a href="../status/">status page</a>.</li>
+</ul>
+<p>The model also rates relevance from 0 to 3, and a story needs at least {{relevance}}. When several stories are good enough, newer ones have an advantage. At most {{daily}} are published a day, at least {{gap}} hours apart.</p>
+<h2>What to keep in mind</h2>
+<p>The short notes under the titles are written by the model from the title and summary in the feed, or copied from that summary. They can be wrong, so follow the link before you rely on one. The model cannot change titles, links, sources or dates.</p>
+<p>Under “Also worth reading” are the best other stories of the day. They do not have to reach {{bar}} points.</p>
+<h2>Use the data</h2>
+<p>The <a href="../feed.xml">RSS feed</a> and the <a href="../feed.json">JSON feed</a> hold the latest 30 stories and need no account. The code and the full history are on <a href="{{repo}}">GitHub</a>.</p>

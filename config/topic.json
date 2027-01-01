@@ -6,12 +6,12 @@
   "site_url": "https://mohabdelkarim.github.io/NexusFeed/",
   "repo_url": "https://github.com/mohabdelkarim/NexusFeed",
   "rules": {
-    "clear_score": 8.5,
+    "min_value": 6.5,
     "min_relevance": 2,
     "max_posts_per_day": 3,
     "min_hours_between_posts": 3,
     "max_article_age_hours": 48,
-    "max_hold_hours": 24,
+    "max_hold_hours": 48,
     "max_candidates": 14
   },
   "source_points": { "S": 2.0, "A": 1.5, "B": 1.0, "C": 0.5 },
@@ -33,7 +33,7 @@
   "title_start_red_flags": ["what is", "how to", "guide to"],
   "feeds": [
     { "name": "OpenAI", "tier": "S", "urls": ["https://openai.com/news/rss.xml"] },
-    { "name": "Anthropic", "tier": "S", "urls": ["https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"] },
+    { "name": "Anthropic", "tier": "S", "via": "a community mirror, not from Anthropic itself", "urls": ["https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"] },
     { "name": "Google AI", "tier": "S", "urls": ["https://blog.google/innovation-and-ai/technology/ai/rss/", "https://blog.google/technology/ai/rss/"] },
     { "name": "Google DeepMind", "tier": "S", "urls": ["https://deepmind.google/blog/rss.xml"] },
     { "name": "Hugging Face", "tier": "S", "urls": ["https://huggingface.co/blog/feed.xml"] },

@@ -17,6 +17,13 @@ runs:
         read -r -a paths <<< "$PATHS"
         git add -- "${paths[@]}"
         if git diff --staged --quiet; then exit 0; fi
+        # Only generated files may change here, and none may disappear.
+        if git diff --staged --name-only --no-renames | grep -vE '^(data/[a-z_]+\.json|README\.md)$'; then
+          echo "::error::Unexpected file in an automated commit"; exit 1
+        fi
+        if git diff --staged --name-only --no-renames --diff-filter=D | grep .; then
+          echo "::error::An automated commit would delete a file"; exit 1
+        fi
         git commit -m "$MESSAGE"
         for attempt in 1 2 3; do
           git pull --rebase && git push origin HEAD:main && exit 0

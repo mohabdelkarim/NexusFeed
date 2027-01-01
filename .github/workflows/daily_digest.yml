@@ -34,6 +34,8 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python daily_digest.py
+      - name: Check the data before it is committed
+        run: python build_site.py
       - uses: ./.github/actions/commit
         env:
           GH_TOKEN: ${{ secrets.PUSH_TOKEN }}

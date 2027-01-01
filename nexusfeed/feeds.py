@@ -16,7 +16,12 @@ HEADERS = {
     "User-Agent": "NexusFeedBot/1.0 (+https://github.com/mohabdelkarim/NexusFeed)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
+STALE_AFTER = timedelta(days=7)
 TIER_ORDER = {"S": 0, "A": 1, "B": 2, "C": 3}
+
+
+class FeedError(RuntimeError):
+    pass
 
 
 @dataclass(frozen=True)
@@ -55,10 +60,11 @@ def download(url: str) -> bytes:
     return response.content
 
 
-def parse_feed(content: bytes, feed: Feed, config: Config, now: datetime) -> list[Article]:
+def select(entries: list, feed: Feed, config: Config, now: datetime) -> list[Article]:
+    """The newest usable stories of a feed."""
     oldest = now - timedelta(hours=config.rules["max_article_age_hours"])
     articles = []
-    for entry in feedparser.parse(content).entries:
+    for entry in entries:
         published = entry_time(entry)
         if not published or not oldest <= published <= now + timedelta(minutes=5):
             continue
@@ -73,23 +79,42 @@ def parse_feed(content: bytes, feed: Feed, config: Config, now: datetime) -> lis
     return sorted(articles, key=lambda a: a.published, reverse=True)[: feed.max_articles]
 
 
-def fetch_feed(feed: Feed, config: Config, now: datetime) -> list[Article]:
+def parse_feed(content: bytes, feed: Feed, config: Config, now: datetime) -> list[Article]:
+    return select(feedparser.parse(content).entries, feed, config, now)
+
+
+def fetch_feed(feed: Feed, config: Config, now: datetime) -> tuple[list[Article], str]:
+    """Recent stories and the state of the feed.
+
+    ok: has entries from the last week, even if none is recent enough to use. stale: only older entries.
+    dead: no address returned a feed with dated entries. The next address is tried until one is ok.
+    """
+    state = "dead"
     for url in feed.urls:
         try:
-            return parse_feed(download(url), feed, config, now)
+            entries = feedparser.parse(download(url)).entries
+            times = [t for entry in entries if (t := entry_time(entry))]
+            if not times:
+                logging.warning("No dated entries for %s via %s", feed.name, url)
+            elif now - max(times) > STALE_AFTER:
+                state = "stale"
+            else:
+                return select(entries, feed, config, now), "ok"
         except requests.RequestException as exc:
             logging.warning("Feed fetch failed for %s via %s: %s", feed.name, url, exc)
         except Exception:  # one malformed feed must not stop the run
             logging.exception("Could not read the feed for %s via %s", feed.name, url)
-    return []
+    return [], state
 
 
-def fetch_all(config: Config, now: datetime) -> list[Article]:
+def fetch_all(config: Config, now: datetime) -> tuple[list[Article], dict[str, str]]:
+    """Recent stories from every feed, and the state of each feed."""
     with ThreadPoolExecutor(max_workers=8) as pool:
-        batches = list(pool.map(lambda feed: fetch_feed(feed, config, now), config.feeds))
-    for feed, batch in zip(config.feeds, batches, strict=True):
-        logging.info("Fetched %s article(s) from %s.", len(batch), feed.name)
-    return [article for batch in batches for article in batch]
+        results = list(pool.map(lambda feed: fetch_feed(feed, config, now), config.feeds))
+    for feed, (batch, state) in zip(config.feeds, results, strict=True):
+        logging.info("Fetched %s article(s) from %s (%s).", len(batch), feed.name, state)
+    states = {feed.name: state for feed, (_, state) in zip(config.feeds, results, strict=True)}
+    return [article for batch, _ in results for article in batch], states
 
 
 def red_flag(title: str, summary: str, config: Config) -> str | None:

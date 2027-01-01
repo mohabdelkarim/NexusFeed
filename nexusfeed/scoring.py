@@ -17,10 +17,17 @@ from .text import clean, truncate
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = "openai/gpt-oss-120b"
 ATTEMPTS = 5
+MAX_WAIT = 120
+# Stored with every story. Change it whenever the prompt, the points or the bar change.
+POLICY = "2027-01"
 
 
 class ScoringError(RuntimeError):
     pass
+
+
+def value(score: dict) -> float:
+    return round(score["novelty"] + score["impact"] + score["source"], 2)
 
 
 @dataclass(frozen=True)
@@ -35,7 +42,13 @@ class Scored:
 
     @property
     def total(self) -> float:
-        return round(self.novelty + self.impact + self.freshness + self.source, 2)
+        """Used to rank stories against each other."""
+        return round(self.value + self.freshness, 2)
+
+    @property
+    def value(self) -> float:
+        """Used to decide whether a story is worth publishing at all. Age does not count here."""
+        return value({"novelty": self.novelty, "impact": self.impact, "source": self.source})
 
 
 def system_prompt(config: Config) -> str:
@@ -111,18 +124,39 @@ def rank(scored: list[Scored], config: Config) -> list[Scored]:
     return sorted(relevant, key=lambda s: (-s.total, TIER_ORDER[s.article.tier], -s.article.published.timestamp()))
 
 
+def clears(story: Scored, config: Config) -> bool:
+    return story.value >= config.rules["min_value"]
+
+
 def _wait(response: requests.Response | None, attempt: int) -> float:
     header = response.headers.get("retry-after", "") if response is not None else ""
     try:
-        return max(1.0, min(120.0, float(header)))
+        seconds = float(header)
+        if seconds > MAX_WAIT:  # the daily limit: trying again in this run only uses up more of it
+            raise ScoringError(f"Groq asks to wait {seconds:.0f} seconds. The daily limit is probably used up.")
+        return max(1.0, seconds)
     except ValueError:
         return float(min(60, 2**attempt))
 
 
+def _error_code(response: requests.Response) -> str:
+    """The provider's error code. The full text stays out of the public log."""
+    try:
+        return str(response.json()["error"]["code"])[:60]
+    except (KeyError, TypeError, ValueError):
+        return "no error code"
+
+
 def score(articles: list[Article], config: Config, now: datetime, api_key: str, sleep=time.sleep) -> list[Scored]:
-    """Score all articles, or raise ScoringError. Never returns a silent empty result."""
-    active, summary_limit = list(articles), 200
+    """Score the articles, asking again for any the model left out.
+
+    Raises ScoringError if fewer than half get a score, so a caller never mistakes a failure for a quiet day.
+    Callers compare the length of the result with the input to see whether it is complete.
+    """
+    missing, done = list(articles), []
+    size, summary_limit = len(articles), 200
     for attempt in range(1, ATTEMPTS + 1):
+        active = missing[:size]
         body = {
             "model": GROQ_MODEL,
             "temperature": 0,
@@ -140,26 +174,28 @@ def score(articles: list[Article], config: Config, now: datetime, api_key: str, 
         except requests.RequestException as exc:
             logging.warning("Groq request failed (attempt %s): %s", attempt, exc)
         if response is not None:
-            status = response.status_code
+            status, result = response.status_code, []
             if status == 200:
                 try:
                     content = response.json()["choices"][0]["message"]["content"]
                     result = parse_scores(json.loads(content), active, config, now)
                 except (KeyError, IndexError, TypeError, ValueError) as exc:
-                    result = []
-                    logging.warning("Groq reply was unreadable (attempt %s): %s", attempt, exc)
-                if len(result) >= (len(active) + 1) // 2:
-                    return result
-                logging.warning("Groq scored %s of %s stories.", len(result), len(active))
-            elif status in {400, 413}:
-                logging.warning("Groq %s (attempt %s): %s", status, attempt, response.text[:300])
-            elif status != 429 and status < 500:
-                raise ScoringError(f"Groq HTTP {status}: check the API key and model access. {response.text[:200]}")
+                    logging.warning("Groq reply was unreadable (attempt %s): %s", attempt, type(exc).__name__)
+                done += result
+                scored = {s.article for s in result}
+                missing = [a for a in missing if a not in scored]
+                if not missing:
+                    return done
+                logging.warning("Groq scored %s of %s stories; %s left.", len(result), len(active), len(missing))
+            elif status not in {400, 413, 429} and status < 500:
+                raise ScoringError(f"Groq HTTP {status} ({_error_code(response)}): check the API key and model access.")
             else:
-                logging.warning("Groq HTTP %s (attempt %s).", status, attempt)
-        if attempt < ATTEMPTS:
+                logging.warning("Groq HTTP %s (attempt %s): %s", status, attempt, _error_code(response))
             # A rate limit says nothing about payload size, so only shrink for other failures.
-            if response is not None and response.status_code in {200, 400, 413}:
-                active, summary_limit = active[: max(4, len(active) * 2 // 3)], max(80, summary_limit - 60)
+            if not result and status in {200, 400, 413}:
+                size, summary_limit = max(4, len(active) // 2), max(80, summary_limit - 60)
+        if attempt < ATTEMPTS:
             sleep(_wait(response, attempt))
-    raise ScoringError("Groq returned no usable scores after all attempts.")
+    if len(done) * 2 < len(articles) or not done:
+        raise ScoringError(f"Groq scored {len(done)} of {len(articles)} stories after all attempts.")
+    return done
