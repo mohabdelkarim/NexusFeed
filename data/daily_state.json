@@ -1,6 +1,23 @@
 {
   "date": "2027-01-01",
   "last_post_time": "2027-01-01T12:49:51Z",
-  "pending_best": null,
+  "pending_best": {
+    "note": "New laws limit AI deepfakes and other online hazards.",
+    "published_at": "2027-01-01T13:00:00Z",
+    "saved_at": "2027-01-01T13:11:23Z",
+    "score": {
+      "freshness": 2.0,
+      "impact": 2.5,
+      "novelty": 2.5,
+      "source": 1.5,
+      "total": 8.5
+    },
+    "source": "The Verge",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model com\u2026",
+    "tier": "A",
+    "title": "Meet the new tech laws of 2027",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "url_hash": "739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4"
+  },
   "posts_today": 1
 }
