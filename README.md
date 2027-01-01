@@ -23,6 +23,19 @@
 [All stories and why they cleared](https://mohabdelkarim.github.io/NexusFeed/)
 <!-- POST_NOW_END -->
 
+## Quick tour
+
+Open the [JSON feed](https://mohabdelkarim.github.io/NexusFeed/feed.json) and compare the latest story with its original source. Subscribe to the RSS feed for future picks.
+
+<details>
+<summary>Preview NexusFeed</summary>
+
+![NexusFeed interface](.github/tour.jpg)
+
+</details>
+
+For research papers to complement the news feed, read [AI Paper Scout](https://github.com/mohabdelkarim/ai-paper-scout).
+
 ## How a story gets published
 
 ```mermaid
