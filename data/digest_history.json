@@ -1,79 +1,29 @@
 {
   "recent_titles": [
     {
-      "cleaned_title": "nvidia kumo-labs tabular language prediction model brings tabular in-context learning llms",
-      "sent_at": "2026-12-16T08:22:35Z",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      "cleaned_title": "physical ai s big year came warning signs possible slowdown",
+      "sent_at": "2027-01-01T12:50:33Z",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
     },
     {
-      "cleaned_title": "more helpful creative agent google flow",
-      "sent_at": "2026-12-16T08:22:35Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"
+      "cleaned_title": "slmcoach context adaptive lm head caching cross turn reuse efficient small language model inference",
+      "sent_at": "2027-01-01T12:50:33Z",
+      "url": "https://arxiv.org/abs/2612.49216"
     },
     {
-      "cleaned_title": "york times reaches licensing deal google",
-      "sent_at": "2026-12-16T08:22:35Z",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      "cleaned_title": "agent native compliance database verifiable records erasure oversight ai agents under eu ai act dora gdpr",
+      "sent_at": "2027-01-01T12:50:33Z",
+      "url": "https://arxiv.org/abs/2612.49247"
     },
     {
-      "cleaned_title": "allstate finally admits massive tech outage was caused ai-driven cyberattacks",
-      "sent_at": "2026-12-16T08:22:35Z",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+      "cleaned_title": "ai is coming up math that even experts find strange",
+      "sent_at": "2027-01-01T12:50:33Z",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
     },
     {
-      "cleaned_title": "scaling git agents: inside cloudflare\u2019s 40 million repository architecture",
-      "sent_at": "2026-12-16T08:22:35Z",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-git"
-    },
-    {
-      "cleaned_title": "google\u2019s 2026 year review: research breakthroughs agentic era",
-      "sent_at": "2026-12-18T21:38:06Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
-    },
-    {
-      "cleaned_title": "anthropic wants pace development. wall street betting acceleration.",
-      "sent_at": "2026-12-18T21:38:06Z",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
-    },
-    {
-      "cleaned_title": "drone swarm talks like dolphins hide military comms while hunting subs",
-      "sent_at": "2026-12-18T21:38:06Z",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs"
-    },
-    {
-      "cleaned_title": "gemini helium available today, replacing month-old gemini 4 hydrogen",
-      "sent_at": "2026-12-18T21:38:06Z",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option"
-    },
-    {
-      "cleaned_title": "redis confirms github breach: hijacked accounts hit signing key",
-      "sent_at": "2026-12-18T21:38:06Z",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-    },
-    {
-      "cleaned_title": "cognition brings its ai coding agent devin iphone ipad",
-      "sent_at": "2026-12-22T16:57:53Z",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
-    },
-    {
-      "cleaned_title": "what if your data analytics agent can learn between requests",
-      "sent_at": "2026-12-22T16:57:53Z",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"
-    },
-    {
-      "cleaned_title": "bringing real time security oversight ai agents",
-      "sent_at": "2026-12-22T16:57:53Z",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
-    },
-    {
-      "cleaned_title": "ai science 5 existential questions answered",
-      "sent_at": "2026-12-22T16:57:53Z",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered"
-    },
-    {
-      "cleaned_title": "google admits ai search is making far fewer people visit websites",
-      "sent_at": "2026-12-22T16:57:53Z",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      "cleaned_title": "cmu s latent space programming lifts minimax h3 64 9 physics iq",
+      "sent_at": "2027-01-01T12:50:33Z",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3"
     }
   ],
   "url_hashes": [
@@ -353,6 +303,11 @@
     "a4b0cfc676150df2c71d5ff23861e0d78d173cdff1247201b1fc415d5aadc5a4",
     "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
     "4caad70aeebeb5e081c026cc0ed2278e693e004072284ccc57c04bb2d7010dc9",
-    "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507"
+    "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507",
+    "2e1d2af3602328b6442017c45a51d529ba8caeb52a8905279452c0879447d1b3",
+    "485af53fde999bc4712544160b15f211ccb32866ed5829bf0904b2c0729fba2e",
+    "ba0a228608fda3dd98ec0ca307ee7a897d268d2301669df22a59f0715123f537",
+    "0a9da094656c9387d1ccbb73bd3558cdcb406ee444c59cf4a7e28ce2050b14cb",
+    "886417f1bd2df86462131f6697f28807176436f884a5f90ba65c3bc8430bac82"
   ]
 }
