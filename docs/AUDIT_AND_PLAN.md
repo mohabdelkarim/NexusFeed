@@ -81,7 +81,7 @@ Done when: regression tests cover each published mistake above and all tests pas
 - On failure, open or update one GitHub issue; this needs no extra secret. Also alert if nothing has been
   published for 5 days.
 - Replace the VentureBeat and Microsoft feeds, or drop them.
-- Commit state as `github-actions[bot]`.
+- Commit state as `MOHAbdelkarim`.
 
 Done when: two consecutive weeks have a run every day and a forced failure opens an issue.
 
