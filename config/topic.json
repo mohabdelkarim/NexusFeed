@@ -22,6 +22,15 @@
     "mcp", "model", "multimodal", "neural", "open source", "open-source", "openai", "programming",
     "runtime", "sdk", "software", "transformer", "vscode"
   ],
+  "topics": {
+    "Models": ["model", "gpt", "gemini", "llm", "gemma", "nemotron", "moe", "weights", "lfm"],
+    "Agents": ["agent", "agentic", "mcp"],
+    "Coding tools": ["coding", "ide", "copilot", "devin", "sdk", "kotlin", "compiler", "test automation", "developer tools"],
+    "Open source": ["open source", "open-source", "open-weight", "open model", "vllm", "llama.cpp", "linux foundation"],
+    "Hardware": ["gpu", "chip", "processor", "quantum", "amd", "ryzen", "data center"],
+    "Research": ["scientist", "researcher", "paper", "study", "clinical"],
+    "Security and policy": ["security", "cybersecurity", "privacy", "law", "liability", "regulation", "lawsuit", "biased"]
+  },
   "red_flags": [
     "top 5", "top 7", "top 10", "top 15", "top 20", "best tools", "best ai tools", "best practices",
     "tutorial", "weekly recap", "weekly roundup", "week in review", "year in review", "roundup",

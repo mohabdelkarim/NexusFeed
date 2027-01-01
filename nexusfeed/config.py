@@ -4,7 +4,7 @@ import json
 import logging
 import os
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from .text import is_safe_url
@@ -45,6 +45,7 @@ class Config:
     red_flags: tuple[str, ...]
     title_start_red_flags: tuple[str, ...]
     feeds: tuple[Feed, ...]
+    topics: dict[str, list[str]] = field(default_factory=dict)  # page title: words that put a story there
 
 
 def load_config(path: Path = ROOT / "config" / "topic.json") -> Config:

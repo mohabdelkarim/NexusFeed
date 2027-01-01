@@ -39,6 +39,7 @@ def to_item(story: scoring.Scored, now: datetime) -> dict:
         "title": article.title,
         "summary": article.summary,
         "note": story.note,
+        "why": story.why,
         "url": article.url,
         "source": article.source,
         "tier": article.tier,

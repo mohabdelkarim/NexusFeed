@@ -233,6 +233,19 @@ class ScoringTests(unittest.TestCase):
         weak = scoring.parse_scores({"stories": [verdict(0, novelty=2, impact=2)]}, [article()], CONFIG, NOW)[0]
         self.assertFalse(scoring.clears(weak, CONFIG))
 
+    def test_reason_with_invented_facts_is_dropped(self):
+        source = article("vLLM 2 adds caching", summary="Serving is faster on AMD cards.")
+        for text, kept in (
+            ("Teams that serve models on AMD cards can expect faster replies.", True),
+            ("Teams that use Kubernetes can expect faster replies.", False),
+            ("Serving becomes 40% faster.", False),
+            ("Developers should review how they serve models.", False),
+            ("If you serve models with vLLM 2, caching is now built in.", True),
+        ):
+            payload = {"stories": [{**verdict(0), "why": text}]}
+            result = scoring.parse_scores(payload, [source], CONFIG, NOW)[0].why
+            self.assertEqual(result, text if kept else "", text)
+
     def test_rate_limit_is_retried(self):
         responses = [reply(429, headers={"retry-after": "7"}), reply(stories=[verdict(0)])]
         sleeps = []
@@ -442,6 +455,21 @@ class SiteTests(unittest.TestCase):
         page = self.build([self.item(1), self.item(2, saved=NOW - timedelta(days=9))], digest_saved=NOW)
         self.assertLess(page.index("Story 1"), page.index("Briefing story"))
         self.assertLess(page.index("Briefing story"), page.index("Story 2"))
+
+    def test_reason_is_shown_when_there_is_one(self):
+        page = self.build([self.item(1, why="Builds get faster."), self.item(2)])
+        self.assertEqual(page.count("Why it matters"), 1)
+        self.assertIn("Builds get faster.", page)
+
+    def test_topic_page_needs_enough_stories(self):
+        self.build([self.item(n, title=f"New coding agent {n}") for n in range(site.TOPIC_MINIMUM)])
+        page = (self.out / "topics" / "agents" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(page.count('<li class="story"'), site.TOPIC_MINIMUM)
+        self.assertIn('href="../../style.css"', page)
+        self.assertIn('href="../topics/agents/"', (self.out / "archive" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn("topics/agents/</loc>", (self.out / "sitemap.xml").read_text(encoding="utf-8"))
+        self.build([self.item(1, title="New coding agent")])
+        self.assertFalse((self.out / "topics").exists())
 
     def test_old_briefing_is_not_shown(self):
         self.assertNotIn("Briefing story", self.build([self.item(1)], digest_saved=NOW - timedelta(hours=40)))

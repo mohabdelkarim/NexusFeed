@@ -62,6 +62,8 @@ At most 3 stories a day, at least 3 hours apart. A story can wait for up to 48 h
 
 The daily top five uses the same scoring without the bar. Every stored story records the model and the version of the rules that judged it.
 
+Each story can also carry one line on why it matters to a developer. The model writes it, and it is dropped if it contains a name or number that is not in the feed. Topics on the site come from the word lists in `config/topic.json`; a topic gets a page once it has 3 stories.
+
 ## How a failure shows
 
 Each finished run writes what it did to `data/status.json`, and the [status page](https://mohabdelkarim.github.io/NexusFeed/status/) shows it. A daily check fails when no run has finished for 24 hours, nothing has been published for 5 days, too many feeds stop working, or the archive is lost. Before anything is committed or published, the data and the built files are checked; if they are damaged, the previous site stays online.

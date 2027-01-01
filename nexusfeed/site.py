@@ -16,9 +16,10 @@ from pathlib import Path
 from . import validate
 from .config import ROOT, Config, load_config
 from .store import Store
-from .text import clean, is_safe_url, parse_time, truncate
+from .text import clean, has_term, is_safe_url, parse_time, truncate
 
 HOME_LIMIT, FEED_LIMIT = 10, 30
+TOPIC_MINIMUM = 3  # fewer stories than this do not make a useful page
 BRIEFING_HOURS = 30  # a briefing older than this is not news any more
 PARTS = {"novelty": 3, "impact": 3, "source": 2}
 ATOM = "http://www.w3.org/2005/Atom"
@@ -76,6 +77,8 @@ def story(item: dict, notes: bool = True) -> str:
         total = f"{sum(parts.values()):g} of {sum(PARTS.values())}"
         meta += f" <details><summary>Score {total}</summary><ul>{detail}</ul></details>"
     text = f"<p>{esc(note(item))}</p>" if notes and note(item) else ""
+    if notes and item.get("why"):
+        text += f'<p class="why">Why it matters: {esc(item["why"])}</p>'
     return (
         f'<li class="story"><a href="{esc(item["url"])}" rel="noopener">{esc(item.get("title"))}</a>'
         f'{text}<div class="meta">{meta}</div></li>'
@@ -135,10 +138,22 @@ def home(items: list[dict], digest: dict, state: dict, now: datetime) -> str:
     return status + "".join(sections) + more
 
 
-def archive(items: list[dict]) -> str:
+def topics(items: list[dict], config: Config) -> dict[str, tuple[str, list[dict]]]:
+    """Topic pages with enough stories, as path: (name, stories). A story can have several topics."""
+    pages = {}
+    for name, words in config.topics.items():
+        found = [i for i in items if any(has_term(f"{i.get('title')} {note(i)}", word) for word in words)]
+        if len(found) >= TOPIC_MINIMUM:
+            pages[f"topics/{re.sub('[^a-z0-9]+', '-', name.lower()).strip('-')}/"] = (name, found)
+    return pages
+
+
+def archive(items: list[dict], topic_pages: dict[str, tuple[str, list[dict]]]) -> str:
+    links = " ".join(f'<a href="../{path}">{esc(name)}</a>' for path, (name, _) in topic_pages.items())
     return (
         "<h1>Archive</h1>"
-        '<form id="search" role="search" hidden><label for="q">Search titles and sources</label>'
+        + (f'<nav class="topics" aria-label="Topics">{links}</nav>' if links else "")
+        + '<form id="search" role="search" hidden><label for="q">Search titles and sources</label>'
         '<input id="q" name="q" type="search" autocomplete="off"><p id="count" role="status"></p></form>'
         + ("".join(days(items, "", notes=False)) or "<p>No stories yet.</p>")
     )
@@ -211,7 +226,7 @@ def page(config: Config, path: str, title: str, description: str, main: str) -> 
             "site": esc(config.site_url),
             "url": esc(url),
             "repo": esc(config.repo_url),
-            "root": "../" if path else "./",
+            "root": "../" * path.count("/") or "./",
             "brand": "p" if path else "h1",  # the other pages have their own h1
             "data": json.dumps(data).replace("<", "\\u003c"),
             "main": main,
@@ -266,8 +281,8 @@ def json_feed(items: list[dict], config: Config) -> str:
     )
 
 
-def sitemap(config: Config) -> str:
-    urls = "".join(f"<url><loc>{esc(config.site_url + path)}</loc></url>" for path in validate.PAGES)
+def sitemap(config: Config, paths: list[str]) -> str:
+    urls = "".join(f"<url><loc>{esc(config.site_url + path)}</loc></url>" for path in paths)
     namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="{namespace}">{urls}</urlset>\n'
 
@@ -279,9 +294,10 @@ def build(config: Config, store: Store, out: Path, now: datetime) -> int:
     shutil.rmtree(out, ignore_errors=True)  # a file left from an older build must not pass the checks
     out.mkdir(parents=True, exist_ok=True)  # Windows keeps the folder itself while it is being served
     picked = f"{config.tagline}, picked from {len(config.feeds)} sources."
+    topic_pages = topics(items, config)
     pages = {
         "": (f"{config.name}: {config.tagline}", picked, home(items, digest, state, now)),
-        "archive/": (f"Archive, {config.name}", f"Every story {config.name} has picked.", archive(items)),
+        "archive/": (f"Archive, {config.name}", f"Every story {config.name} has picked.", archive(items, topic_pages)),
         "about/": (f"How it works, {config.name}", f"How {config.name} chooses its stories.", about(config)),
         "status/": (
             f"Status, {config.name}",
@@ -289,11 +305,14 @@ def build(config: Config, store: Store, out: Path, now: datetime) -> int:
             status_page(config, state),
         ),
     }
+    for path, (name, found) in topic_pages.items():
+        main = f'<h1>{esc(name)}</h1><p><a href="../../archive/">All stories</a></p>' + "".join(days(found, "", True))
+        pages[path] = (f"{name}, {config.name}", f"{name}: stories picked by {config.name}.", main)
     for path, (title, description, main) in pages.items():
         store.write(out / path / "index.html", page(config, path, title, description, main))
     (out / "feed.xml").write_bytes(rss(items, config))
     store.write(out / "feed.json", json_feed(items, config))
-    store.write(out / "sitemap.xml", sitemap(config))
+    store.write(out / "sitemap.xml", sitemap(config, list(pages)))
     for asset in (ROOT / "web").iterdir():
         if asset.suffix != ".html":
             shutil.copy(asset, out / asset.name)

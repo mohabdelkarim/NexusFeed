@@ -38,6 +38,7 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> bool:
             "rank": position,
             "title": s.article.title,
             "note": s.note,
+            "why": s.why,
             "url": s.article.url,
             "source": s.article.source,
             "published_at": isoformat(s.article.published),

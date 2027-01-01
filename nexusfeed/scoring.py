@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
 from dataclasses import dataclass
 from datetime import datetime
@@ -18,6 +19,8 @@ GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = "openai/gpt-oss-120b"
 ATTEMPTS = 5
 MAX_WAIT = 120
+ADVICE = re.compile(r"\b(should|must|need to|consider|ensure)\b|^(adopt|use|apply|try|review|check)\b", re.IGNORECASE)
+COMMON_NAMES = {"ai", "api", "apis", "llm", "llms", "sdk", "gpu", "gpus", "i"}
 # Stored with every story. Change it whenever the prompt, the points or the bar change.
 POLICY = "2027-01"
 
@@ -39,6 +42,7 @@ class Scored:
     freshness: float
     source: float
     note: str
+    why: str = ""
 
     @property
     def total(self) -> float:
@@ -65,9 +69,13 @@ Score EVERY story:
   a colleague. Use only facts stated in that story's title and summary. Never add names, numbers or causes
   that are not there. No hype words (boosts, reshapes, groundbreaking, powerful). If the title and summary
   do not say what happened, return an empty note.
+- why: one sentence, at most 22 words, saying which developers this affects and what changes for them.
+  Describe, do not advise: no "should", "must", "consider", "adopt" or "ensure". It must follow directly from the
+  title and summary. Never guess, and never repeat the note. Return an empty why when it would be true of many
+  other stories, or when nothing concrete changes for developers; that is common and fine.
 
 Reply with JSON only:
-{{"stories": [{{"id": 0, "relevance": 0, "novelty": 0.0, "impact": 0.0, "note": ""}}]}}"""
+{{"stories": [{{"id": 0, "relevance": 0, "novelty": 0.0, "impact": 0.0, "note": "", "why": ""}}]}}"""
 
 
 def user_prompt(articles: list[Article], summary_limit: int) -> str:
@@ -84,6 +92,15 @@ def freshness(published: datetime, now: datetime) -> float:
         if hours < limit:
             return points
     return 0.0
+
+
+def grounded(text: str, article: Article) -> str:
+    """Drop advice, and a sentence with a number or a name that the feed did not give."""
+    if ADVICE.search(text):
+        return ""
+    known = set(re.findall(r"[a-z0-9]+", f"{article.title} {article.summary}".lower())) | COMMON_NAMES
+    names = re.findall(r"(?<!^)\b[A-Z][A-Za-z0-9]*|\b[a-z]+[A-Z][A-Za-z0-9]*|\d+", text)
+    return text if all(name.lower() in known for name in names) else ""
 
 
 def _bounded(value: object) -> float:
@@ -112,6 +129,7 @@ def parse_scores(payload: object, articles: list[Article], config: Config, now: 
                 freshness=freshness(article.published, now),
                 source=config.source_points[article.tier],
                 note=truncate(clean(item.get("note")), 200),
+                why=grounded(truncate(clean(item.get("why")), 200), article),
             )
         except (KeyError, TypeError, ValueError, OverflowError):
             continue
