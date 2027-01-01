@@ -88,7 +88,7 @@ python -m unittest discover -s tests
 
 ## How well does it choose?
 
-A hand-checked set of past and recent headlines lives in [`eval/`](eval). `python eval/run.py` measures the relevance gate against it. Current result: on 24 headlines it agrees on 21, and all 14 stories it let through were on topic (22 December 2026). The labels were drafted with AI assistance and the set is small, so treat this as a regression check, not a benchmark.
+A hand-checked set of past and recent headlines lives in [`eval/`](eval). `python eval/run.py` measures the relevance gate against it. Current result: on 24 headlines it agrees on 21, and all 14 stories it let through were on topic (22 December 2026). The set is small, so treat this as a regression check, not a benchmark.
 
 ## Project notes
 
