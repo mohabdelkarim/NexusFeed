@@ -1,8 +1,8 @@
 # NexusFeed
 
-**AI and software news for developers.** 16 sources are read several times a day, every story is scored, and only those at 8.5 out of 10 or above are published.
+**AI and software news for developers.** 16 sources are read several times a day, every story is scored, and only the few that matter most to developers are published.
 
-[**Read the site**](https://mohabdelkarim.github.io/NexusFeed/) · [RSS](https://mohabdelkarim.github.io/NexusFeed/feed.xml) · [JSON feed](https://mohabdelkarim.github.io/NexusFeed/feed.json)
+[**Read the site**](https://mohabdelkarim.github.io/NexusFeed/) · [RSS](https://mohabdelkarim.github.io/NexusFeed/feed.xml) · [JSON feed](https://mohabdelkarim.github.io/NexusFeed/feed.json) · [Status](https://mohabdelkarim.github.io/NexusFeed/status/)
 
 [![CI](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/ci.yml/badge.svg)](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/ci.yml)
 [![Curator](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/news_bot.yml/badge.svg)](https://github.com/mohabdelkarim/NexusFeed/actions/workflows/news_bot.yml)
@@ -42,8 +42,8 @@ For research papers to complement the news feed, read [AI Paper Scout](https://g
 flowchart LR
   A[16 feeds] --> B[Drop listicles and repeats]
   B --> C[Model: relevance, novelty, impact]
-  C --> D[Code: freshness, source, total]
-  D --> E{On topic and 8.5+}
+  C --> D[Code: source points, freshness]
+  D --> E{On topic and 6.5+ of 8}
   E -->|yes| F[Site, RSS, README]
   E -->|no| G[Dropped]
 ```
@@ -52,13 +52,21 @@ flowchart LR
 |---|---|---|
 | Novelty | 0 to 3 | model |
 | Impact | 0 to 3 | model |
-| Freshness | 0 to 2 | code, from the publish time |
 | Source | 0.5 to 2 | code, from the source tier |
+| Freshness (order only, not in the score) | 0 to 2 | code, from the publish time |
 | Relevance (gate, not added) | at least 2 of 3 | model |
 
-At most 3 stories a day, at least 3 hours apart. A story that has to wait loses freshness while it waits. Titles, links and sources always come from the feed; the model cannot change them.
+A story needs 6.5 of 8 points. Freshness decides which one goes first, but does not rule a story out: until January 2027 it did, and most stories older than a few hours could not be published however good they were.
 
-The daily top five uses the same scoring without the 8.5 bar.
+At most 3 stories a day, at least 3 hours apart. A story can wait for up to 48 hours after it came out. Titles, links and sources always come from the feed; the model cannot change them.
+
+The daily top five uses the same scoring without the bar. Every stored story records the model and the version of the rules that judged it.
+
+Each story can also carry one line on why it matters to a developer. The model writes it, and it is dropped if it contains a name or number that is not in the feed. Topics on the site come from the word lists in `config/topic.json`; a topic gets a page once it has 3 stories.
+
+## How a failure shows
+
+Each finished run writes what it did to `data/status.json`, and the [status page](https://mohabdelkarim.github.io/NexusFeed/status/) shows it. A daily check fails when no run has finished for 24 hours, nothing has been published for 5 days, too many feeds stop working, or the archive is lost. Before anything is committed or published, the data and the built files are checked; if they are damaged, the previous site stays online.
 
 ## Run your own
 
@@ -70,7 +78,7 @@ No server and no database: GitHub Actions runs it, and the repository stores the
 4. Under Settings, Pages, set the source to GitHub Actions.
 5. Enable the workflows in the Actions tab, then follow [Scheduled runs](#scheduled-runs). Without that step a fork skips them.
 
-Then delete the files in `data/` to start with an empty archive.
+Then delete the JSON files in `data/` to start with an empty archive. The first run creates them again.
 
 ### Run locally
 
@@ -88,7 +96,7 @@ python -m unittest discover -s tests
 
 ## How well does it choose?
 
-A hand-checked set of past and recent headlines lives in [`eval/`](eval). `python eval/run.py` measures the relevance gate against it. Current result: on 24 headlines it agrees on 21, and all 14 stories it let through were on topic (22 December 2026). The set is small, so treat this as a regression check, not a benchmark.
+A hand-checked set of past and recent headlines lives in [`eval/`](eval). `python eval/run.py` measures the relevance gate against it. Current result: on 24 headlines it agrees on 21, and all 14 stories it let through were on topic (22 December 2026). That was measured with `gpt-oss-20b`; the current `gpt-oss-120b` has not been measured yet. The set is small, so treat this as a regression check, not a benchmark.
 
 ## Project notes
 

@@ -15,18 +15,21 @@ runs:
         SLACK_WEBHOOK_URL: ${{ inputs.slack-webhook }}
         RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       run: |
-        if [ -n "$GH_TOKEN" ]; then
-          login=$(gh api user --jq .login)
-          [[ "$login" == mohabdelkarim ]] || exit 1
-        fi
-        title="$GITHUB_WORKFLOW is failing"
-        number=""
-        [ -n "$GH_TOKEN" ] && number=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+        # Slack first: a problem with the token must not silence both channels.
+        python slack_notify.py --text "CI failed: $GITHUB_WORKFLOW $RUN_URL" || true
         if [ -z "$GH_TOKEN" ]; then
           echo "No PUSH_TOKEN: relying on the failure email from GitHub."
-        elif [ -n "$number" ]; then
+          exit 0
+        fi
+        login=$(gh api user --jq .login) || login=""
+        if [[ "$login" != mohabdelkarim ]]; then
+          echo "::error::PUSH_TOKEN does not work as mohabdelkarim, so no issue was opened."
+          exit 1
+        fi
+        title="$GITHUB_WORKFLOW is failing"
+        number=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+        if [ -n "$number" ]; then
           gh issue comment "$number" --body "Failed again: $RUN_URL"
         else
           gh issue create --title "$title" --label bug --body "The last run failed: $RUN_URL"
         fi
-        python slack_notify.py --text "CI failed: $GITHUB_WORKFLOW $RUN_URL" || true

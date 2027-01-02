@@ -36,6 +36,8 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python main.py
+      - name: Check the data before it is committed
+        run: python build_site.py
       - uses: ./.github/actions/commit
         env:
           GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
@@ -43,6 +45,7 @@ jobs:
           message: "Update the news feed [skip ci]"
           paths: data README.md
       - name: Announce a new story on Slack
+        continue-on-error: true
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_AI_PIPELINES }}
         run: |
@@ -51,7 +54,7 @@ jobs:
           from slack_notify import slack_post
           result = json.load(open("run_result.json", encoding="utf-8"))
           if result["posted"]:
-              slack_post(f"{result['title']}\nScore {result['score']}\n{result['url']}")
+              slack_post(f"{result['title']}\nScore {result['score']} of 8\n{result['url']}")
           PY
 
       - if: failure()

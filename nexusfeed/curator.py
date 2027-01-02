@@ -6,7 +6,7 @@ import json
 import logging
 from datetime import UTC, datetime, timedelta
 
-from . import feeds, readme, scoring
+from . import feeds, readme, scoring, status
 from .config import Config, configure_logging, groq_api_key, load_config
 from .store import Store
 from .text import isoformat, parse_time, title_key
@@ -32,25 +32,6 @@ def load_memory(store: Store, now: datetime) -> dict:
     }
 
 
-def record(item: dict) -> dict:
-    """A story as stored in posted_now.json and in the held slot."""
-    return {
-        key: item[key]
-        for key in (
-            "url_hash",
-            "title",
-            "summary",
-            "note",
-            "url",
-            "source",
-            "tier",
-            "published_at",
-            "saved_at",
-            "score",
-        )
-    }
-
-
 def to_item(story: scoring.Scored, now: datetime) -> dict:
     article = story.article
     return {
@@ -58,12 +39,15 @@ def to_item(story: scoring.Scored, now: datetime) -> dict:
         "title": article.title,
         "summary": article.summary,
         "note": story.note,
+        "why": story.why,
         "url": article.url,
         "source": article.source,
         "tier": article.tier,
         "published_at": isoformat(article.published),
         "saved_at": isoformat(now),
+        "judged": {"model": scoring.GROQ_MODEL, "policy": scoring.POLICY, "at": isoformat(now)},
         "score": {
+            "relevance": story.relevance,
             "novelty": story.novelty,
             "impact": story.impact,
             "freshness": story.freshness,
@@ -74,7 +58,7 @@ def to_item(story: scoring.Scored, now: datetime) -> dict:
 
 
 def rescore_held(held: dict | None, config: Config, now: datetime, memory: dict) -> dict | None:
-    """A held story ages: recompute freshness, and drop it once too old or below the bar."""
+    """A held story ages: recompute freshness, which ranks it, and drop it once too old."""
     if not isinstance(held, dict) or "score" not in held or held.get("url_hash") in memory["hashes"]:
         return None
     published = parse_time(held.get("published_at"))
@@ -86,7 +70,7 @@ def rescore_held(held: dict | None, config: Config, now: datetime, memory: dict)
         score["total"] = round(sum(float(score[k]) for k in ("novelty", "impact", "freshness", "source")), 2)
     except (KeyError, TypeError, ValueError):
         return None
-    return {**held, "score": score} if score["total"] >= config.rules["clear_score"] else None
+    return {**held, "score": score}
 
 
 def may_publish(state: dict, config: Config, now: datetime) -> bool:
@@ -110,21 +94,22 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> dict:
 
     title_cutoff = now - timedelta(hours=TITLE_MEMORY_HOURS)
     seen_titles = [r["cleaned_title"] for r in memory["recent_titles"] if parse_time(r["posted_at"]) >= title_cutoff]
+    articles, feed_states = feeds.fetch_all(config, now)
+    if feed_states and "ok" not in feed_states.values():
+        raise feeds.FeedError("No feed returned anything from the last week.")
     candidates = feeds.pick_candidates(
-        feeds.fetch_all(config, now),
+        articles,
         config,
         set(memory["hashes"]) | {i.get("url_hash") for i in archive},
         seen_titles,
     )
     logging.info("%s candidate(s) to score.", len(candidates))
 
-    best = None
-    if candidates:
-        ranked = scoring.rank(scoring.score(candidates, config, now, api_key), config)
-        for story in ranked[:5]:
-            logging.info("%.2f (relevance %s) %s", story.total, story.relevance, story.article.title)
-        if ranked and ranked[0].total >= config.rules["clear_score"]:
-            best = to_item(ranked[0], now)
+    scored = scoring.score(candidates, config, now, api_key) if candidates else []
+    ranked = scoring.rank(scored, config)
+    for story in ranked[:5]:
+        logging.info("value %.2f, rank %.2f: %s", story.value, story.total, story.article.title)
+    best = next((to_item(story, now) for story in ranked if scoring.clears(story, config)), None)
 
     held = state["pending_best"]
     if held and (not best or held["score"]["total"] > best["score"]["total"]):
@@ -132,7 +117,7 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> dict:
 
     published = None
     if best and may_publish(state, config, now):
-        published = record({**best, "saved_at": isoformat(now)})
+        published = {**best, "saved_at": isoformat(now)}
         archive = [published, *[i for i in archive if i.get("url_hash") != published["url_hash"]]][:ARCHIVE_LIMIT]
         memory["hash_records"].append({"hash": published["url_hash"], "posted_at": published["saved_at"]})
         memory["recent_titles"].append(
@@ -147,6 +132,15 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> dict:
         state["pending_best"] = best
         logging.info("Nothing published%s.", "; holding the best story" if best else "")
 
+    if published:
+        outcome = "published"
+    elif len(scored) < len(candidates):
+        outcome = "partial"
+    else:
+        outcome = "held" if best else "nothing_selected"
+    status.record_run(
+        store, now, len(archive), feed_states, outcome=outcome, candidates=len(candidates), scored=len(scored)
+    )
     store.save("posted_now.json", archive)
     store.save("posted_articles.json", memory)
     store.save("daily_state.json", state)
@@ -155,7 +149,7 @@ def run(config: Config, store: Store, now: datetime, api_key: str) -> dict:
         "posted": bool(published),
         "title": published["title"] if published else "",
         "url": published["url"] if published else "",
-        "score": published["score"]["total"] if published else 0.0,
+        "score": scoring.value(published["score"]) if published else 0.0,
     }
 
 
@@ -166,8 +160,8 @@ def main() -> int:
     result_path.unlink(missing_ok=True)
     try:
         result = run(load_config(), store, datetime.now(UTC), groq_api_key())
-    except scoring.ScoringError as exc:
-        logging.error("Scoring failed: %s", exc)
+    except (feeds.FeedError, scoring.ScoringError) as exc:
+        logging.error("Run failed: %s", exc)
         return 1
     store.write(result_path, json.dumps(result) + "\n")
     return 0

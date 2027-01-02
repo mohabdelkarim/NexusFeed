@@ -1,2 +1,8 @@
 feedparser==6.0.12
 requests==2.33.0
+# Needed by the two above. Pinned so that every run installs the same code.
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+sgmllib3k==1.0.0
+urllib3==2.8.1

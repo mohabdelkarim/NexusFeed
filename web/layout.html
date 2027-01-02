@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{site}}social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{root}}icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{name}}" href="{{root}}feed.xml">
+<link rel="alternate" type="application/feed+json" title="{{name}}" href="{{root}}feed.json">
+<link rel="stylesheet" href="{{root}}style.css">
+<script src="{{root}}site.js" defer></script>
+<script type="application/ld+json">{{data}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <{{brand}} class="brand"><a href="{{root}}">{{name}}</a></{{brand}}>
+  <p>{{tagline}}</p>
+  <nav aria-label="Main"><a href="{{root}}archive/">Archive</a> <a href="{{root}}about/">How it works</a> <a href="{{root}}feed.xml">RSS</a> <a href="{{repo}}">GitHub</a></nav>
+</header>
+<main id="main">
+{{main}}
+</main>
+<footer>
+  <p>Stories are picked and summed up automatically. Titles and links come from the original sources.</p>
+  <p><a href="{{root}}about/">How it works</a> <a href="{{root}}status/">Status</a> <a href="{{root}}feed.xml">RSS</a> <a href="{{root}}feed.json">JSON feed</a> <a href="{{repo}}/issues">Report a bad pick</a></p>
+</footer>
+</body>
+</html>
