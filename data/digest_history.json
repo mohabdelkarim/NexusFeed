@@ -24,6 +24,31 @@
       "cleaned_title": "cmu s latent space programming lifts minimax h3 64 9 physics iq",
       "sent_at": "2027-01-01T12:50:33Z",
       "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3"
+    },
+    {
+      "cleaned_title": "anthropic says it unintentionally sent chat location data third party",
+      "sent_at": "2027-01-02T00:14:03Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "cleaned_title": "plaud says hacker may have accessed your private recordings conversations",
+      "sent_at": "2027-01-02T00:14:03Z",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "cleaned_title": "testmu ai introduces embody giving ai agents access real devices desktops",
+      "sent_at": "2027-01-02T00:14:03Z",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody"
+    },
+    {
+      "cleaned_title": "detecting speech without ai just 18 kib c",
+      "sent_at": "2027-01-02T00:14:03Z",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "cleaned_title": "dbtrail uses duckdb parquet postgresql analytics",
+      "sent_at": "2027-01-02T00:14:03Z",
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics"
     }
   ],
   "url_hashes": [
@@ -308,6 +333,11 @@
     "485af53fde999bc4712544160b15f211ccb32866ed5829bf0904b2c0729fba2e",
     "ba0a228608fda3dd98ec0ca307ee7a897d268d2301669df22a59f0715123f537",
     "0a9da094656c9387d1ccbb73bd3558cdcb406ee444c59cf4a7e28ce2050b14cb",
-    "886417f1bd2df86462131f6697f28807176436f884a5f90ba65c3bc8430bac82"
+    "886417f1bd2df86462131f6697f28807176436f884a5f90ba65c3bc8430bac82",
+    "84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210",
+    "866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90",
+    "d0b9f2a483c74a8fee3c1774d6574d3b34ce0562eb37a14f4662405a79ccf3fc",
+    "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896",
+    "13a2e0c45bf12479cf47269aea05b8e825a4ef439b8abfbe9376d9ad9aa26c41"
   ]
 }

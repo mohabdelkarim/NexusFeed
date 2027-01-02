@@ -1,51 +1,51 @@
 {
-  "date": "2027-01-01",
-  "saved_at": "2027-01-01T12:50:33Z",
+  "date": "2027-01-02",
+  "saved_at": "2027-01-02T00:14:03Z",
   "stories": [
     {
-      "note": "Physical AI trends reshape work, war, robotics supply chains",
-      "published_at": "2027-01-01T12:00:59Z",
+      "note": "Anthropic unintentionally sent Claude chat titles and location data to a third\u2011party fraud prevention platform.",
+      "published_at": "2027-01-01T16:56:47Z",
       "rank": 1,
-      "score": 8.5,
-      "source": "Ars Technica",
-      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
+      "score": 6.5,
+      "source": "The Verge",
+      "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     },
     {
-      "note": "New small language model inference method improves efficiency",
-      "published_at": "2027-01-01T05:00:00Z",
+      "note": "Plaud said a hacker may have accessed private recordings, transcriptions, and AI summaries.",
+      "published_at": "2027-01-01T21:08:31Z",
       "rank": 2,
-      "score": 7.5,
-      "source": "arXiv cs.AI",
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "url": "https://arxiv.org/abs/2612.49216"
-    },
-    {
-      "note": "New compliance database records AI agent actions for regulations",
-      "published_at": "2027-01-01T05:00:00Z",
-      "rank": 3,
-      "score": 7.5,
-      "source": "arXiv cs.AI",
-      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-      "url": "https://arxiv.org/abs/2612.49247"
-    },
-    {
-      "note": "AI generates novel math concepts that surprise experts",
-      "published_at": "2026-12-31T19:27:58Z",
-      "rank": 4,
-      "score": 7.0,
-      "source": "TechCrunch",
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
-    },
-    {
-      "note": "Latent Space Programming boosts MiniMax-H3 physics performance",
-      "published_at": "2026-12-31T17:58:14Z",
-      "rank": 5,
       "score": 6.0,
-      "source": "MarkTechPost",
-      "title": "CMU\u2019s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
-      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3"
+      "source": "The Verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "note": "TestMu AI launched Embody, a sandbox giving AI coding and testing agents access to real devices and desktops.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "rank": 3,
+      "score": 6.0,
+      "source": "InfoQ",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody"
+    },
+    {
+      "note": "A speech detection method was implemented in 18 KB of C without using AI.",
+      "published_at": "2027-01-01T20:54:03Z",
+      "rank": 4,
+      "score": 6.0,
+      "source": "Hacker News",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "note": "DBTrail added PostgreSQL support, replicating data to Parquet files queried with DuckDB.",
+      "published_at": "2026-12-31T19:52:00Z",
+      "rank": 5,
+      "score": 5.5,
+      "source": "InfoQ",
+      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics"
     }
   ]
 }
