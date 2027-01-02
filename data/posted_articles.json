@@ -1,10 +1,6 @@
 {
   "hash_records": [
     {
-      "hash": "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
-      "posted_at": "2026-12-03T09:55:36Z"
-    },
-    {
       "hash": "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
       "posted_at": "2026-12-04T18:52:51Z"
     },
@@ -53,18 +49,11 @@
     "536ab1248283decb8eb597aa718ab9449d9d15521c5adf126b7778bd2eae884f",
     "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
     "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
-    "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
     "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
     "e926f93a8e87b1bef613062eedcf79f9e9cb0139e35085a7d9884ba49c3af047",
     "fe5c30f30227b2e6a0ee91843d8d790ade1361342f0dd4549ee054dd3d693edf"
   ],
   "recent_titles": [
-    {
-      "cleaned_title": "article beyond pass rate scoring ai test automation reliability perception intent",
-      "posted_at": "2026-12-03T09:55:36Z",
-      "score": 8.5,
-      "source": "InfoQ AI/ML"
-    },
     {
       "cleaned_title": "meet minimax m4 2 74t open weight moe model built chip limits",
       "posted_at": "2026-12-04T18:52:51Z",
